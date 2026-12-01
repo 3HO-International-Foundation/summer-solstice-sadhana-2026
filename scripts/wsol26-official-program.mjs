@@ -281,6 +281,15 @@ yogiTea.description = "Bazaar stalls and the Yogi Tea Café: Yogi Tea and evenin
 const churuata = fixture.venues.find((v) => v.id === "churuata");
 if (!churuata) throw new Error("fixture has no churuata venue");
 churuata.description = "Workshops, classes and the evening gong. Meals are in the Dining Hall.";
+// The pin on the map's flag pole was labelled "ASTA" and described as the main program space
+// by mistake (owner, 2026-12-01): it is the FLAG POLE, a landmark, and no session happens there.
+// Same id, so the import renames it in place; no longer a featured orientation chip.
+const flagPole = fixture.venues.find((v) => v.id === "asta");
+if (!flagPole) throw new Error("fixture has no asta venue");
+flagPole.name = "FLAG POLE";
+flagPole.description = "Landmark between First Aid and the Churuata.";
+delete flagPole.featured;
+flagPole.kind = "landmark";
 // Pinned on the map (owner, 2026-11-23): Dining Hall in the lower part of the yellow block,
 // where the artwork's "KITCHEN" label sits; the Kitchen pin moves up to the block's top part
 // so the two 48 px tap targets do not overlap.

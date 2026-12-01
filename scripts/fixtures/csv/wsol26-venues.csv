@@ -1,6 +1,6 @@
 id,name,description,mapX,mapY,color,number,featured,kind
 tantric-shelter,TANTRIC SHELTER,White Tantric Yoga® hall. Doors close when a kriya begins and stay closed until it ends.,21.7,66.6,#ffffff,1,1,
-asta,ASTA,"Main program space: Sadhana, kriyas, lectures and the Solstice night chant.",56.8,56.8,#c9714f,2,2,
+asta,FLAG POLE,Landmark between First Aid and the Churuata.,56.8,56.8,#c9714f,2,,landmark
 churuata,CHURUATA,"Workshops, classes and the evening gong. Meals are in the Dining Hall.",65.2,61.1,#8b4a2b,3,3,
 gurdwara,GURDWARA,"Head covered, shoes off. Open all day for quiet meditation; Kirtan each evening.",84.9,40.4,#a3261d,4,4,
 campfire,CAMPFIRE,"Evening gatherings under the sky: storytelling, circles and the bazaar hours.",63.2,88.5,#2b4d8c,5,,

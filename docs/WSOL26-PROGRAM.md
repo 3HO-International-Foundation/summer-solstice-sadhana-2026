@@ -36,7 +36,7 @@ The other tabs:
 | Artifact | Content |
 |---|---|
 | `scripts/wsol26-official-program.mjs` | The transcription: every session as code, with the reading decisions below. Run it to rewrite the fixture (it bumps `version`). |
-| `scripts/fixtures/wsol26.json` (v16) | `program` 93 items over Dec 15–21 (9 tagged "To be announced"), `venues` 24 (Inco Park promoted to a program venue, Tree Pavilion and Dining Hall added), `teachers` 17. |
+| `scripts/fixtures/wsol26.json` (v18) | `program` 93 items over Dec 15–21 (9 tagged "To be announced"), `venues` 24 (Inco Park promoted to a program venue, Tree Pavilion and Dining Hall added), `teachers` 17. |
 | `references/wsol26-teachers-production.json` | Snapshot of the 12 presenters production first carried (ids, names, name variants, bios, photos), so the fixture and the CSV reuse their ids. The other six come from the summer booklet data or the Teacher Needs tab (see the name table below). |
 | `scripts/fixtures/csv/wsol26-{program,venues,teachers}.csv` | What goes into **Event App → Import** (`npm run fixtures:csv -- wsol26`). |
 
@@ -94,6 +94,9 @@ How the cells were turned into items:
 - **Rewiring Stress into Strength** (Sun 1:45–3:30, the all-camp class) is at the Tantric
   Shelter, as its cell text says (owner, 2026-11-24; it was published at Churuata from
   2026-10-29).
+- **FLAG POLE** (pin 2, id `asta`): the pin on the map's flag pole was published as "ASTA",
+  the main program space, and shown as an orientation chip. It is the Flag Pole, a landmark,
+  and no session happens there (owner, 2026-12-01). Same id, so the import renames it.
 - **White Tantric Yoga® – Day One/Two/Three**: 8:00 AM (warm-ups) to 5:30 PM, description
   carries "gates open 7:15". The sheet does not state the end time.
 - **Kids Camp** 9:00–5:00 on Wed–Sun as "To be announced" (the Youth camp tab is empty but
