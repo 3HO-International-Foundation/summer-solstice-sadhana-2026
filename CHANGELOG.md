@@ -116,6 +116,7 @@ ships, its `Unreleased` bullets move into a dated section below — newest on to
   cache bump) — pin 2 was labelled ASTA and described as the main program space; it is the
   FLAG POLE, a landmark between First Aid and the Churuata, where no session happens
   (owner, 2026-12-01). Same id `asta`, now `kind: landmark` and no longer a featured chip.
+  Imported into production (content version 36).
 - **WSOL26: Rewiring Stress into Strength at the Tantric Shelter** (fixture v16 → v17;
   `scripts/` and docs only, no cache bump) — Sunday's all-camp class moves back from Churuata,
   as its cell in the sheet says (owner, 2026-11-24). Imported into production.

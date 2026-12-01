@@ -96,7 +96,8 @@ How the cells were turned into items:
   2026-10-29).
 - **FLAG POLE** (pin 2, id `asta`): the pin on the map's flag pole was published as "ASTA",
   the main program space, and shown as an orientation chip. It is the Flag Pole, a landmark,
-  and no session happens there (owner, 2026-12-01). Same id, so the import renames it.
+  and no session happens there (owner, 2026-12-01). Same id, so the import renames it
+  (imported 2026-12-01, content version 36).
 - **White Tantric Yoga® – Day One/Two/Three**: 8:00 AM (warm-ups) to 5:30 PM, description
   carries "gates open 7:15". The sheet does not state the end time.
 - **Kids Camp** 9:00–5:00 on Wed–Sun as "To be announced" (the Youth camp tab is empty but
