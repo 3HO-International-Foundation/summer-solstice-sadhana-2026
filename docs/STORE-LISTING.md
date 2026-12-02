@@ -20,8 +20,15 @@ Character limits noted per field. Prepared 2026-09-14.
 ## Play short description (≤80 chars)
 
 ```
-Program, maps, menus & announcements for 3HO events — works fully offline.
+Program, map, menus & news for 3HO Kundalini Yoga events — works offline.
 ```
+
+Google Play has no keyword field: it ranks only on the title, this short
+description and the full description. So the search terms we target
+(Kundalini Yoga, Solstice, Sadhana, retreat, festival, camp) must appear in
+those texts — the Apple keyword list below does nothing on Play. Store
+listing text can be edited in Play Console without shipping a new build.
+(Updated 2026-12-02.)
 
 ## Full description (both stores)
 
@@ -49,6 +56,9 @@ without connectivity. No account needed, no ads, no tracking.
 
 New 3HO events appear in the app as they are published — one app for every
 gathering.
+
+Built for 3HO's Kundalini Yoga gatherings: Solstice Sadhana celebrations,
+retreats, festivals and yoga camps.
 ```
 
 ## Apple promotional text (≤170 chars)
