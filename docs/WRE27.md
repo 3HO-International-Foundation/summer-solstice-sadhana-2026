@@ -60,11 +60,20 @@ absolute URLs, which the plugin passes through untouched, so nothing goes into
 - **Lunch and dinner have no venue**, because the page gives none.
 - **Categories**: Sadhana, Gurdwara, Breathwalk, Meal, Logistics, Class, Women's
   Circle, Chant Night.
-- **Teachers**: six, with the bios shortened from the page. "Gurubachan Kaur
-  Khalsa" and "Nam Hari Kaur Khalsa" are facilitator aliases of the same teachers.
+- **Teachers**: six, with the page's full bios. Each bio starts with the role
+  line the page shows under the name, and the landing cards use that line as the
+  role. "Gurubachan Kaur Khalsa" and "Nam Hari Kaur Khalsa" are facilitator
+  aliases of the same teachers.
+- **The owner's rule (2026-12-09)**: for now, the program, teachers and
+  information are copied as they appear on the 3ho.org landing, because there is
+  no other source. The questionable details stay as published (see Open
+  questions).
 - **Info pages**: About the Experience, Venue & Arrival, Lodging & Meals,
-  Cancellations & Transfers. The page hides its support email addresses, so the
-  copy says "in writing to 3HO Support".
+  Cancellations & Transfers. About the Experience carries the rest of the
+  landing, in one page so the Info catalog needs no new ids: the introduction,
+  who it is for, the nine practices, the three themes, what you will gain,
+  practical tools, after the three days, and registration. The page hides its
+  support email addresses, so the copy says "in writing to 3HO Support".
 - **No prices**: neither page lists amounts yet. The landing's third fact is
   "Meals: All vegetarian meals included" instead of a rate.
 

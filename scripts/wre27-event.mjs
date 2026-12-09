@@ -78,6 +78,8 @@ const venues = [
 ];
 
 /* ------------------------------------------------------------- teachers */
+// Bios are the page's full text. The first paragraph is the role line shown under the
+// name on the 3ho.org page; the landing's people cards use it as `role`.
 const teachers = [
   {
     id: "rupinder-khalsa",
@@ -85,9 +87,13 @@ const teachers = [
     facilitatorNames: ["Rupinder Khalsa"],
     photo: `${MEDIA}/2026/10/Rupinder-Khalsa_2-e1795014004282.jpg`,
     bio: [
-      "KRI Teacher Trainer and Mentor · Yoga for Women & Mental Health.",
-      "Rupinder Khalsa is a Mentor and a KRI Level 1 and Level 2 Certified Kundalini Yoga Teacher (currently completing Level 3), specializing in Yoga for Women and Yoga for Mental Health. She has developed yoga programs focused on emotional well-being and supporting women survivors of violence and trauma, and has taught throughout South and North America.",
-      "She served as Executive Director of Fundación Mujer de Luz in Chile and worked in marketing at Sikh Dharma International. She currently serves as a Board Member of 3HO International and as a Minister of Sikh Dharma International, and studies Gurbani Kirtan (Naad Yoga) under Ustad Narinder Singh. A wife and mother, she has lived the yogic lifestyle for over 17 years.",
+      "KRI Teacher Trainer and Mentor · Yoga for Women & Mental Health",
+      "Rupinder Khalsa is a Mentor, a KRI Level 1 and Level 2 Certified Kundalini Yoga Teacher (currently completing Level 3), specializing in Yoga for Women and Yoga for Mental Health.",
+      "She has developed yoga programs focused on emotional well-being and supporting women survivors of violence and trauma, in collaboration with nonprofit and for-profit organizations. She has taught programs throughout South and North America.",
+      "Through teacher trainings, immersions, masterclasses, retreats, women's programs, and individual consultations, Rupinder has supported people in their personal growth, always placing dignity, safety, and empowerment at the heart of her work.",
+      "She also brings years of experience in business and nonprofit leadership, having served as Executive Director of Fundación Mujer de Luz in Chile and worked in marketing at Sikh Dharma International. She currently serves as a Board Member of 3HO International and as a Minister of Sikh Dharma International.",
+      "Rupinder is also a student of Gurbani Kirtan (Naad Yoga) under Ustad Narinder Singh of India.",
+      "A wife and mother, Rupinder has lived the yogic lifestyle for over 17 years. Through her teaching, she inspires others to face life's challenges with courage, balance, and stability. Her approach invites students into a space of groundedness, clarity, and genuine integration.",
     ].join("\n\n"),
   },
   {
@@ -96,9 +102,10 @@ const teachers = [
     facilitatorNames: ["Hari Bhajan Kaur"],
     photo: `${MEDIA}/2026/10/Hari-Bhajan-Kaur-Khalsa.png`,
     bio: [
-      "Naad Yoga & Kirtan Artist.",
-      "Hari Bhajan Kaur, whose name means Song of God, has sung mantras and Shabads since childhood. A devoted student of Naad Yoga, she has shared Kirtan around the world through meditative mantra music and spiritual songs in English and Sanskrit, and has recorded an album of Shabads and affirmations created especially for women.",
-      "Through Kundalini Yoga, meditation and Gurbani she supports women and their families on their spiritual journeys, creating a space for inner stillness, healing and connection.",
+      "Naad Yoga & Kirtan Artist",
+      "Hari Bhajan Kaur, whose name means Song of God, has spent her life singing mantras and Shabads since childhood. A devoted student of Naad Yoga, she has shared her gift of Kirtan around the world, touching thousands of hearts through her meditative mantra music and spiritual songs in English and Sanskrit.",
+      "Through the teachings of Kundalini Yoga, meditation, and Gurbani, she has dedicated herself to supporting women and their families on their spiritual journeys, helping them cultivate inner strength, compassion, and a deeper connection with their true selves. She has also recorded an album featuring Shabads and affirmations created especially for women, offering a source of inspiration, reflection, and spiritual nourishment.",
+      "Her music is infused with compassion, prayer, and spiritual strength. With her angelic voice and heartfelt devotion, she creates a space for inner stillness, healing, and connection, touching the heart and uplifting the spirit of all who listen.",
     ].join("\n\n"),
   },
   {
@@ -107,9 +114,10 @@ const teachers = [
     facilitatorNames: ["Gurubachan Kaur", "Gurubachan Kaur Khalsa"],
     photo: `${MEDIA}/2026/11/gurubachan_kaur_warm_v2_1795021486520.jpg`,
     bio: [
-      "50+ Years Yogic Lifestyle & Community Leader.",
-      "Gurubachan Kaur has lived the yogic lifestyle for over 50 years. She raised her three children through the teachings of Kundalini Yoga and Sikh Dharma and is now a proud grandmother of four. Over the years she has supported women, families and couples through direct, compassionate communication and a practical, down-to-earth approach.",
-      "She is also the owner of Mata G Vegetarian Kitchen, opened in Albuquerque's Nob Hill neighborhood in 2018.",
+      "50+ Years Yogic Lifestyle & Community Leader",
+      "Gurubachan Kaur has lived the yogic lifestyle for over 50 years, she has raised her three children through the teachings of Kundalini Yoga and Sikh Dharma and is now a proud grandmother of four. A dedicated businesswoman, she brings the same values of integrity, compassion, and service to her professional and personal life.",
+      "Throughout the years, she has supported women, families, and couples through direct, compassionate communication and a practical, down-to-earth approach, helping them cultivate greater happiness, joy, healthier relationships, and a deeper experience of love in everyday life.",
+      "Gurubachan Kaur is also the owner of Mata G Vegetarian Kitchen, which opened in Albuquerque's Nob Hill neighborhood in 2018. The name Mata G honors the respected and nurturing mother. Mata G aims to nourish the body and uplift the spirit, bringing health, happiness, and nourishment to the community.",
     ].join("\n\n"),
   },
   {
@@ -118,9 +126,10 @@ const teachers = [
     facilitatorNames: ["Adi Shakti Kaur"],
     photo: `${MEDIA}/2026/10/Adi-Shakti-Kaur_2-1.png`,
     bio: [
-      "Educator, Musician & Kirtan Leader.",
-      "Adi Shakti Kaur homeschools her four children with a special emphasis on their connection to the spiritual path and traditions of our community, bringing the teachings of Kundalini Yoga into everyday family life. She helps create the Children's Camp at the 3HO Summer Solstice.",
-      "A gifted musician, she loves sharing Gurbani Kirtan from her heart with the Sangat.",
+      "Educator, Musician & Kirtan Leader",
+      "Adi Shakti Kaur is an educator who currently homeschools her four children, placing a special emphasis on nurturing their connection to the beautiful spiritual path and traditions of our community. She brings the teachings of Kundalini Yoga to life in practical, everyday ways, helping translate spiritual wisdom into meaningful experiences that support family life, personal growth, and a deeper connection to our values.",
+      "She is actively involved in supporting the Children's Camp at the 3HO Summer Solstice, helping create a meaningful and enriching experience for the next generation.",
+      "A gifted musician, Adi Shakti Kaur loves sharing Gurbani Kirtan from her heart with the Sangat. Through her music, her dedication to education, and her warm presence, she brings radiance, compassion, and joy to every space she enters, fostering an atmosphere of devotion, connection, and spiritual warmth.",
     ].join("\n\n"),
   },
   {
@@ -129,9 +138,9 @@ const teachers = [
     facilitatorNames: ["Sat Bachan Kaur"],
     photo: `${MEDIA}/2026/11/Foto-Sat-Bachan-Kaur.jpg`,
     bio: [
-      "Founder of Kundalini Community Yoga School & Yoga Mujer · Lead Trainer in Conscious Pregnancy.",
-      "Sat Bachan Kaur supports women through the full arc of life, from pregnancy to motherhood and beyond. She is a Lead Trainer in Conscious Pregnancy, a KRI-approved program for prenatal and postnatal Kundalini Yoga teaching.",
-      "A Sikh for 20 years, she has shared these teachings with women across Chile, the Americas and Europe. She brings a background in Anthropology, ongoing studies in Psychology, and training in Aromatherapy and healing modalities.",
+      "Founder of Kundalini Community Yoga School & Yoga Mujer · Lead Trainer in Conscious Pregnancy",
+      "She is the founder of Kundalini Community Yoga School and Yoga Mujer, devoted to supporting women through the full arc of life, from pregnancy to motherhood and beyond. She is a Lead Trainer in Conscious Pregnancy, a KRI-approved program for prenatal and postnatal Kundalini Yoga teaching.",
+      "A Sikh for 20 years, she has shared these teachings with women across Chile, the Americas, and Europe, empowering them with practical tools for resilience and self-trust. With a background in Anthropology and ongoing studies in Psychology (plus training in Aromatherapy and healing modalities) Sat Bachan brings warmth, depth, and real-life integration to this experience.",
     ].join("\n\n"),
   },
   {
@@ -140,8 +149,9 @@ const teachers = [
     facilitatorNames: ["Nam Hari Kaur", "Nam Hari Kaur Khalsa"],
     photo: `${MEDIA}/2026/11/Nam-Hari-Kaur.jpg`,
     bio: [
-      "Akara Numerology Teacher & Author · 30+ Years of Counseling Experience.",
-      "Nam Hari Kaur Khalsa is a globally respected teacher of Akara Numerology. Co-founder and lead teacher of the Akara Numerology Mastery Academy, she trained personally with Yogi Bhajan for seven years and is the author of Akara Numerology. Her monthly numerology forecasts on 3HO.org are read worldwide.",
+      "Akara Numerology Teacher & Author · 30+ Years of Counseling Experience",
+      "Nam Hari Kaur Khalsa is a globally respected teacher of Akara Numerology with over 30 years of counseling experience. Co-founder and lead teacher of the Akara Numerology Mastery Academy, she trained personally with Yogi Bhajan for seven years and is the author of Akara Numerology.",
+      "Her monthly numerology forecasts on 3HO.org are read worldwide and help thousands align with the energetic themes of each month. For this Women's Renewal Experience, Nam Hari offers guidance that brings clarity to your life cycles, strengthens your self-understanding, and supports decision-making from intuition rather than pressure, so you can live your identity with confidence.",
     ].join("\n\n"),
   },
 ];
@@ -337,13 +347,44 @@ const infoPages = [
     featured: true,
     content: [
       "## The Journey to the Heart",
-      "Three days of Kundalini Yoga, meditation, sound, movement, dance, art, women's circles, nourishing food and numerology — an immersion into healing, reconnection and the freedom to love more openly.",
+      "Somewhere along the way, we learned to guard our hearts. We learned to be strong, to carry the weight of expectations, and to show up for everyone else. Yet in protecting ourselves, we quietly placed our own joy and vitality on hold.",
+      "¶",
+      "This immersion is an invitation to lay down that armor and remember the freedom of simply feeling alive: three days into healing, reconnection, and the freedom to love more openly.",
+      "> When you stop defending and begin listening, the clarity you've been seeking is already waiting within.",
+      "## Is this experience for you?",
+      "This experience is for women who feel ready to make space for themselves and explore a deeper relationship with their own hearts. Whether you are seasoned in practice or newly drawn to the sacred, this retreat meets you exactly as you are.",
+      "∙ Perhaps you have spent years caring for others and are finally ready to pause, receive, and reconnect with your own essence.",
+      "∙ Perhaps you are moving through a life transition and want to navigate the next chapter with renewed clarity, strength, and trust.",
+      "∙ Perhaps life is good on the outside, yet you sense there is far more space for true joy, ease, and authentic expression.",
+      "∙ Or perhaps you simply feel called to deepen your spiritual practice, explore Kundalini Yoga, and share sacred space with conscious women.",
+      "No prior Kundalini Yoga experience is needed: teachers offer clear instructions, modifications and trauma-informed guidance, and you can always rest or pause.",
+      "## What you will experience",
+      "Nine doorways back to your center, blending ancestral yogic technology with sisterhood and sacred creative expression:",
+      "∙ Kundalini Yoga",
+      "∙ Meditation",
+      "∙ Sound",
+      "∙ Movement",
+      "∙ Dance",
+      "∙ Art",
+      "∙ Women's circles",
+      "∙ Nourishing food",
+      "∙ Numerology",
       "## Three days, three themes",
-      "∙ Day 1 · Release — Return to Yourself",
-      "∙ Day 2 · Reconnect — Awaken the Heart",
-      "∙ Day 3 · Radiate — Embody Your Truth",
-      "## Who it is for",
-      "Women who feel ready to make space for themselves, whether seasoned in practice or newly drawn to it. No prior Kundalini Yoga experience is needed: teachers offer clear instructions, modifications and trauma-informed guidance, and you can always rest or pause.",
+      "∙ Day 1 · Release — Return to Yourself: quiet the mental noise and loosen old patterns.",
+      "∙ Day 2 · Reconnect — Awaken the Heart: deepen your connection with intuition and feminine wisdom.",
+      "∙ Day 3 · Radiate — Embody Your Truth: live from your truth, with renewed clarity to lead, create and love.",
+      "## What you will gain",
+      "∙ A deeper relationship with yourself: meet yourself beyond self-judgment and old stories.",
+      "∙ A more open and loving heart: feel deeply without being defined by every passing feeling, and give and receive love freely.",
+      "∙ A stronger connection with women: circles, shared practice, conversation, laughter and movement, free from comparison.",
+      "## Practical tools for everyday life",
+      "∙ Stillness amid demands: moments of calm and emotional balance even when daily life feels demanding.",
+      "∙ Conscious leadership: lead and communicate with clarity and purpose at work, in your business and in your community.",
+      "∙ New ways of responding: recognize old patterns and choose responses aligned with your deeper values.",
+      "∙ Intentional relationships: more presence, gratitude and openness in your relationships and practices.",
+      "## When you go home",
+      "You return home with a quieter mind, a deeper sense of connection, and a clearer understanding of what truly matters to you, inspired to protect space for the practices that nourish your spirit every day.",
+      "> You do not need to become someone else to live a more joyful and fulfilling life. You can begin by coming home to yourself.",
       "## Registration",
       "Register online at register.3ho.org. Active 3HO Premium and IKYTA members save $50: ask 3HO Support or IKYTA Support for your member code before you buy.",
     ].join("\n"),
@@ -478,7 +519,7 @@ const landingBody = {
     title: "Meet your teachers",
     items: teachers.map((teacher) => ({
       name: teacher.name,
-      role: teacher.bio.split("\n\n")[0].replace(/\.$/, ""),
+      role: teacher.bio.split("\n\n")[0],
       photo: teacher.photo,
     })),
   },
