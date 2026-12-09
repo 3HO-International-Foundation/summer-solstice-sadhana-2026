@@ -59,7 +59,7 @@ export const infoGroupCatalog: InfoGroupSpec[] = [
     id: "start-here",
     title: "Start Here",
     description: "Orientation, getting around, climate, hydration and basic camp setup.",
-    pages: ["page-welcome", "page-9", "page-terms", "page-bringing-home"],
+    pages: ["page-welcome", "page-9", "page-terms", "page-bringing-home", "wre27-about", "wre27-arrival"],
   },
   {
     id: "health-safety",
@@ -71,7 +71,7 @@ export const infoGroupCatalog: InfoGroupSpec[] = [
     id: "camp-life",
     title: "Camp Life",
     description: "Meals, showers, toilets, bazaar, lost & found, leaving camp and security.",
-    pages: ["page-12", "page-15", "page-16", "page-eco-3ho"],
+    pages: ["page-12", "page-15", "page-16", "page-eco-3ho", "wre27-lodging-meals"],
   },
   {
     id: "rules",
@@ -119,7 +119,7 @@ export const infoGroupCatalog: InfoGroupSpec[] = [
     id: "faq",
     title: "FAQ",
     description: "Frequently asked questions about tickets, accommodations, payments and cancellations.",
-    pages: ["page-faq-general", "page-faq-tickets", "page-faq-accommodations", "page-faq-payment", "page-faq-cancellation"],
+    pages: ["page-faq-general", "page-faq-tickets", "page-faq-accommodations", "page-faq-payment", "page-faq-cancellation", "wre27-refunds"],
   },
   {
     id: MORE_GROUP_ID,
@@ -168,7 +168,9 @@ export const pageTitles: Record<string, string> = {
 };
 
 /** Booklet pages that read as the event's headline documents. */
-const featuredPageIds = new Set(["code-of-conduct", "page-17"]);
+// The WRE27 pages arrive through the plugin, which stores no `group` or `featured`,
+// so their ids are listed here and in the catalog above.
+const featuredPageIds = new Set(["code-of-conduct", "page-17", "wre27-about", "wre27-arrival"]);
 
 export function pageDisplayTitle(page: InfoHubPage) {
   return pageTitles[page.id] ?? page.title;

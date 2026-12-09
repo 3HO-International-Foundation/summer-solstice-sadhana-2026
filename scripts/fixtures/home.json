@@ -16,6 +16,11 @@
       "summary": "Seven days by the lake in Florida: White Tantric Yoga® Dec 17–19, the Solstice on Dec 20, and a program for the whole family.",
       "cover": "http://localhost:3999/photos/event-cover.svg",
       "registrationUrl": "https://register.3ho.org/"
+    },
+    "womens-renewal-2027": {
+      "summary": "The Journey to the Heart: three days of Kundalini Yoga, sound, movement and women's circles in Española, right after Summer Solstice.",
+      "cover": "https://www.3ho.org/wp-content/uploads/2026/10/CR_36769.jpg",
+      "registrationUrl": "https://register.3ho.org/e/wre27/?ref=event_app&utm_source=event_app&utm_medium=events_list&utm_campaign=womens_renewal_2027"
     }
   },
   "posts": [
@@ -261,6 +266,374 @@
           {
             "question": "Is there a payment plan?",
             "answer": "Yes. Monthly installments are available at checkout."
+          }
+        ]
+      }
+    },
+    {
+      "id": "landing-wre27",
+      "eventSlug": "wsol26",
+      "pinned": true,
+      "status": "published",
+      "publishedAt": "2026-12-09T15:00:00+00:00",
+      "kicker": "After Summer Solstice 2027",
+      "title": "A Woman's Renewal Experience 2027",
+      "tagline": "The Journey to the Heart: three days to release, reconnect and radiate, right after Summer Solstice.",
+      "summary": "June 28-30, 2027 in Española, NM. Kundalini Yoga, sound, movement and women's circles.",
+      "startDate": "2027-06-28",
+      "endDate": "2027-06-30",
+      "location": "Hacienda Guru Ram Das Ashram, Española, NM",
+      "hero": {
+        "image": "https://www.3ho.org/wp-content/uploads/2026/10/CR_36769.jpg",
+        "alt": "Two women smiling together at a 3HO gathering"
+      },
+      "cardImage": "https://www.3ho.org/wp-content/uploads/2026/11/WRE-1.png",
+      "cardImageAlt": "Two women embracing outdoors",
+      "facts": [
+        {
+          "icon": "calendar",
+          "label": "Dates",
+          "value": "June 28-30, 2027"
+        },
+        {
+          "icon": "map-pin",
+          "label": "Venue",
+          "value": "Hacienda Guru Ram Das Ashram"
+        },
+        {
+          "icon": "utensils",
+          "label": "Meals",
+          "value": "All vegetarian meals included"
+        }
+      ],
+      "cta": {
+        "url": "https://register.3ho.org/e/wre27/?ref=event_app&utm_source=event_app&utm_medium=landing&utm_campaign=womens_renewal_2027",
+        "label": "Register today"
+      },
+      "highlights": [
+        "The smoothest transition after Summer Solstice and White Tantric Yoga®, 20 minutes away.",
+        "Kundalini Yoga, meditation, sound, dance, art, numerology and women's circles.",
+        "Beginner-friendly, with practical tools to carry home."
+      ],
+      "about": {
+        "kicker": "What you get",
+        "title": "Nine doorways back to your center",
+        "body": "Somewhere along the way, we learned to guard our hearts. This immersion is an invitation to lay down that armor and remember the freedom of simply feeling alive.\n\nEach day has a theme, guiding you step by step from stillness and release into heart-centered connection and everyday empowerment.",
+        "image": "https://www.3ho.org/wp-content/uploads/2026/10/CR_39397.jpg",
+        "imageAlt": "A woman in white meditating with her hands on her heart",
+        "includes": [
+          "Daily Sadhana and Gurdwara program",
+          "Kundalini Yoga and meditation",
+          "Sound current and kirtan",
+          "Bhangra dance and Celestial Communication",
+          "Akara Numerology: your Heart number",
+          "Women's circles and a 40-day practice to take home",
+          "Vegetarian breakfast, lunch and dinner"
+        ],
+        "callout": {
+          "icon": "utensils",
+          "title": "Meals included. Lodging is not included.",
+          "body": "Rooms near Española fill quickly right after Solstice. Book your stay early."
+        }
+      },
+      "schedule": {
+        "kicker": "Program",
+        "title": "Three days, three themes",
+        "days": [
+          {
+            "label": "Day 1",
+            "date": "Jun 28",
+            "title": "Release — Return to Yourself",
+            "items": [
+              "Sadhana",
+              "Women's Circle",
+              "Numerology",
+              "Moon Centers",
+              "Bhangra",
+              "Chant night"
+            ]
+          },
+          {
+            "label": "Day 2",
+            "date": "Jun 29",
+            "title": "Reconnect — Awaken the Heart",
+            "items": [
+              "Sadhana",
+              "Wisdom of the Heart",
+              "Numerology",
+              "Sound current",
+              "Celestial Communication"
+            ]
+          },
+          {
+            "label": "Day 3",
+            "date": "Jun 30",
+            "title": "Radiate — Embody Your Truth",
+            "items": [
+              "Sadhana",
+              "Leading from the Heart",
+              "Yogic food",
+              "Heart-centered communication",
+              "Closing circle"
+            ]
+          }
+        ]
+      },
+      "people": {
+        "kicker": "Teachers",
+        "title": "Meet your teachers",
+        "items": [
+          {
+            "name": "Rupinder Khalsa",
+            "role": "KRI Teacher Trainer and Mentor · Yoga for Women & Mental Health",
+            "photo": "https://www.3ho.org/wp-content/uploads/2026/10/Rupinder-Khalsa_2-e1795014004282.jpg"
+          },
+          {
+            "name": "Hari Bhajan Kaur",
+            "role": "Naad Yoga & Kirtan Artist",
+            "photo": "https://www.3ho.org/wp-content/uploads/2026/10/Hari-Bhajan-Kaur-Khalsa.png"
+          },
+          {
+            "name": "Gurubachan Kaur",
+            "role": "50+ Years Yogic Lifestyle & Community Leader",
+            "photo": "https://www.3ho.org/wp-content/uploads/2026/11/gurubachan_kaur_warm_v2_1795021486520.jpg"
+          },
+          {
+            "name": "Adi Shakti Kaur",
+            "role": "Educator, Musician & Kirtan Leader",
+            "photo": "https://www.3ho.org/wp-content/uploads/2026/10/Adi-Shakti-Kaur_2-1.png"
+          },
+          {
+            "name": "Sat Bachan Kaur",
+            "role": "Founder of Kundalini Community Yoga School & Yoga Mujer · Lead Trainer in Conscious Pregnancy",
+            "photo": "https://www.3ho.org/wp-content/uploads/2026/11/Foto-Sat-Bachan-Kaur.jpg"
+          },
+          {
+            "name": "Nam Hari Kaur",
+            "role": "Akara Numerology Teacher & Author · 30+ Years of Counseling Experience",
+            "photo": "https://www.3ho.org/wp-content/uploads/2026/11/Nam-Hari-Kaur.jpg"
+          }
+        ]
+      },
+      "banner": {
+        "title": "Member savings",
+        "body": "Active 3HO Premium and IKYTA members save $50. Ask 3HO Support or IKYTA Support for your code before you buy.",
+        "linkLabel": "Read the FAQ",
+        "linkUrl": "#landing-faq"
+      },
+      "faq": {
+        "kicker": "FAQ",
+        "title": "Good to know",
+        "items": [
+          {
+            "question": "Can I attend if I'm new to Kundalini Yoga?",
+            "answer": "Yes. The experience is beginner-friendly: teachers give clear instructions, modifications and trauma-informed guidance, and you can rest or pause whenever you need."
+          },
+          {
+            "question": "How does the transition from Summer Solstice work?",
+            "answer": "After Solstice, take the scenic 20-minute drive down to Hacienda Guru Ram Das Ashram in Española and arrive for the opening on June 28. Arrival guidelines with check-in times and parking directions are sent before the event."
+          },
+          {
+            "question": "Is lodging included?",
+            "answer": "No. Registration includes all meals but not overnight lodging. Nearby rooms fill quickly after Solstice, so book early.",
+            "links": [
+              {
+                "label": "LYF Rentals",
+                "href": "https://www.lyfrentals.com/"
+              },
+              {
+                "label": "Española Ashram stays",
+                "href": "https://www.espanolaashram.com/pages/accommodations"
+              }
+            ]
+          },
+          {
+            "question": "What is the cancellation policy?",
+            "answer": "Until June 13, 2027 you can cancel for a partial refund, minus a $75 fee per ticket; processing and booking fees are non-refundable. From June 14 there are no refunds, but you can transfer your ticket to another attendee. Requests go in writing to 3HO Support."
+          }
+        ]
+      }
+    },
+    {
+      "id": "landing-wre27-event",
+      "eventSlug": "womens-renewal-2027",
+      "pinned": false,
+      "status": "published",
+      "publishedAt": "2026-12-09T15:00:00+00:00",
+      "kicker": "Registration",
+      "title": "A Woman's Renewal Experience 2027",
+      "tagline": "The Journey to the Heart: three days to release, reconnect and radiate, right after Summer Solstice.",
+      "summary": "June 28-30, 2027 in Española, NM. Kundalini Yoga, sound, movement and women's circles.",
+      "startDate": "2027-06-28",
+      "endDate": "2027-06-30",
+      "location": "Hacienda Guru Ram Das Ashram, Española, NM",
+      "hero": {
+        "image": "https://www.3ho.org/wp-content/uploads/2026/10/CR_36769.jpg",
+        "alt": "Two women smiling together at a 3HO gathering"
+      },
+      "cardImage": "https://www.3ho.org/wp-content/uploads/2026/11/WRE-1.png",
+      "cardImageAlt": "Two women embracing outdoors",
+      "facts": [
+        {
+          "icon": "calendar",
+          "label": "Dates",
+          "value": "June 28-30, 2027"
+        },
+        {
+          "icon": "map-pin",
+          "label": "Venue",
+          "value": "Hacienda Guru Ram Das Ashram"
+        },
+        {
+          "icon": "utensils",
+          "label": "Meals",
+          "value": "All vegetarian meals included"
+        }
+      ],
+      "cta": {
+        "url": "https://register.3ho.org/e/wre27/?ref=event_app&utm_source=event_app&utm_medium=landing&utm_campaign=womens_renewal_2027",
+        "label": "Register today"
+      },
+      "highlights": [
+        "The smoothest transition after Summer Solstice and White Tantric Yoga®, 20 minutes away.",
+        "Kundalini Yoga, meditation, sound, dance, art, numerology and women's circles.",
+        "Beginner-friendly, with practical tools to carry home."
+      ],
+      "about": {
+        "kicker": "What you get",
+        "title": "Nine doorways back to your center",
+        "body": "Somewhere along the way, we learned to guard our hearts. This immersion is an invitation to lay down that armor and remember the freedom of simply feeling alive.\n\nEach day has a theme, guiding you step by step from stillness and release into heart-centered connection and everyday empowerment.",
+        "image": "https://www.3ho.org/wp-content/uploads/2026/10/CR_39397.jpg",
+        "imageAlt": "A woman in white meditating with her hands on her heart",
+        "includes": [
+          "Daily Sadhana and Gurdwara program",
+          "Kundalini Yoga and meditation",
+          "Sound current and kirtan",
+          "Bhangra dance and Celestial Communication",
+          "Akara Numerology: your Heart number",
+          "Women's circles and a 40-day practice to take home",
+          "Vegetarian breakfast, lunch and dinner"
+        ],
+        "callout": {
+          "icon": "utensils",
+          "title": "Meals included. Lodging is not included.",
+          "body": "Rooms near Española fill quickly right after Solstice. Book your stay early."
+        }
+      },
+      "schedule": {
+        "kicker": "Program",
+        "title": "Three days, three themes",
+        "days": [
+          {
+            "label": "Day 1",
+            "date": "Jun 28",
+            "title": "Release — Return to Yourself",
+            "items": [
+              "Sadhana",
+              "Women's Circle",
+              "Numerology",
+              "Moon Centers",
+              "Bhangra",
+              "Chant night"
+            ]
+          },
+          {
+            "label": "Day 2",
+            "date": "Jun 29",
+            "title": "Reconnect — Awaken the Heart",
+            "items": [
+              "Sadhana",
+              "Wisdom of the Heart",
+              "Numerology",
+              "Sound current",
+              "Celestial Communication"
+            ]
+          },
+          {
+            "label": "Day 3",
+            "date": "Jun 30",
+            "title": "Radiate — Embody Your Truth",
+            "items": [
+              "Sadhana",
+              "Leading from the Heart",
+              "Yogic food",
+              "Heart-centered communication",
+              "Closing circle"
+            ]
+          }
+        ]
+      },
+      "people": {
+        "kicker": "Teachers",
+        "title": "Meet your teachers",
+        "items": [
+          {
+            "name": "Rupinder Khalsa",
+            "role": "KRI Teacher Trainer and Mentor · Yoga for Women & Mental Health",
+            "photo": "https://www.3ho.org/wp-content/uploads/2026/10/Rupinder-Khalsa_2-e1795014004282.jpg"
+          },
+          {
+            "name": "Hari Bhajan Kaur",
+            "role": "Naad Yoga & Kirtan Artist",
+            "photo": "https://www.3ho.org/wp-content/uploads/2026/10/Hari-Bhajan-Kaur-Khalsa.png"
+          },
+          {
+            "name": "Gurubachan Kaur",
+            "role": "50+ Years Yogic Lifestyle & Community Leader",
+            "photo": "https://www.3ho.org/wp-content/uploads/2026/11/gurubachan_kaur_warm_v2_1795021486520.jpg"
+          },
+          {
+            "name": "Adi Shakti Kaur",
+            "role": "Educator, Musician & Kirtan Leader",
+            "photo": "https://www.3ho.org/wp-content/uploads/2026/10/Adi-Shakti-Kaur_2-1.png"
+          },
+          {
+            "name": "Sat Bachan Kaur",
+            "role": "Founder of Kundalini Community Yoga School & Yoga Mujer · Lead Trainer in Conscious Pregnancy",
+            "photo": "https://www.3ho.org/wp-content/uploads/2026/11/Foto-Sat-Bachan-Kaur.jpg"
+          },
+          {
+            "name": "Nam Hari Kaur",
+            "role": "Akara Numerology Teacher & Author · 30+ Years of Counseling Experience",
+            "photo": "https://www.3ho.org/wp-content/uploads/2026/11/Nam-Hari-Kaur.jpg"
+          }
+        ]
+      },
+      "banner": {
+        "title": "Member savings",
+        "body": "Active 3HO Premium and IKYTA members save $50. Ask 3HO Support or IKYTA Support for your code before you buy.",
+        "linkLabel": "Read the FAQ",
+        "linkUrl": "#landing-faq"
+      },
+      "faq": {
+        "kicker": "FAQ",
+        "title": "Good to know",
+        "items": [
+          {
+            "question": "Can I attend if I'm new to Kundalini Yoga?",
+            "answer": "Yes. The experience is beginner-friendly: teachers give clear instructions, modifications and trauma-informed guidance, and you can rest or pause whenever you need."
+          },
+          {
+            "question": "How does the transition from Summer Solstice work?",
+            "answer": "After Solstice, take the scenic 20-minute drive down to Hacienda Guru Ram Das Ashram in Española and arrive for the opening on June 28. Arrival guidelines with check-in times and parking directions are sent before the event."
+          },
+          {
+            "question": "Is lodging included?",
+            "answer": "No. Registration includes all meals but not overnight lodging. Nearby rooms fill quickly after Solstice, so book early.",
+            "links": [
+              {
+                "label": "LYF Rentals",
+                "href": "https://www.lyfrentals.com/"
+              },
+              {
+                "label": "Española Ashram stays",
+                "href": "https://www.espanolaashram.com/pages/accommodations"
+              }
+            ]
+          },
+          {
+            "question": "What is the cancellation policy?",
+            "answer": "Until June 13, 2027 you can cancel for a partial refund, minus a $75 fee per ticket; processing and booking fees are non-refundable. From June 14 there are no refunds, but you can transfer your ticket to another attendee. Requests go in writing to 3HO Support."
           }
         ]
       }
