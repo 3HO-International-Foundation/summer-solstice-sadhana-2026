@@ -48,6 +48,18 @@ export function TeachersView() {
     };
   }, [synced]);
 
+  // A newly published event can carry its program before its teachers.
+  if (data.teachers.length === 0) {
+    return (
+      <div className="card rounded-2xl p-8 text-center">
+        <p className="text-lg font-bold text-stone-900">Teachers coming soon</p>
+        <p className="mt-2 text-sm text-stone-600">
+          The teachers for this event will be announced here. The app updates by itself when they are.
+        </p>
+      </div>
+    );
+  }
+
   return (
     <section className="grid grid-cols-2 gap-3.5 sm:grid-cols-3">
       {data.teachers.map((teacher) => {

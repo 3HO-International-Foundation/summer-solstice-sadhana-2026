@@ -59,7 +59,7 @@ export const infoGroupCatalog: InfoGroupSpec[] = [
     id: "start-here",
     title: "Start Here",
     description: "Orientation, getting around, climate, hydration and basic camp setup.",
-    pages: ["page-welcome", "page-9", "page-terms", "page-bringing-home", "wre27-about", "wre27-arrival"],
+    pages: ["page-welcome", "page-9", "page-terms", "page-bringing-home", "wre27-about", "wre27-arrival", "ssol27-about"],
   },
   {
     id: "health-safety",
@@ -168,9 +168,9 @@ export const pageTitles: Record<string, string> = {
 };
 
 /** Booklet pages that read as the event's headline documents. */
-// The WRE27 pages arrive through the plugin, which stores no `group` or `featured`,
+// The WRE27 and SSOL27 pages arrive through the plugin, which stores no `group` or `featured`,
 // so their ids are listed here and in the catalog above.
-const featuredPageIds = new Set(["code-of-conduct", "page-17", "wre27-about", "wre27-arrival"]);
+const featuredPageIds = new Set(["code-of-conduct", "page-17", "wre27-about", "wre27-arrival", "ssol27-about"]);
 
 export function pageDisplayTitle(page: InfoHubPage) {
   return pageTitles[page.id] ?? page.title;
