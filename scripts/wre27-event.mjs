@@ -15,8 +15,8 @@
  *   npm run fixtures:csv -- womens-renewal-2027      → CSVs for Event App → Import
  *
  * Besides the fixture it writes
- * scripts/fixtures/csv/womens-renewal-2027-landings.production.json: both
- * landings with the production slug of Winter Solstice (`winter-solstice-2026`
+ * scripts/fixtures/csv/womens-renewal-2027-landings.production.json: the three
+ * landings (Winter Solstice, the WRE event, Summer Solstice 2027) with the production slug of Winter Solstice (`winter-solstice-2026`
  * instead of the mock's `wsol26`), ready for Import → Landings on www.3ho.org.
  *
  * Joins are by NAME (docs/CONTENT-MODEL.md): every `location` must be a venue
@@ -566,6 +566,9 @@ const landings = [
   { id: "landing-wre27", eventSlug: MOCK_WSOL, pinned: true, ...landingBody },
   // On the event's own home, so opening the event also offers registration.
   { id: "landing-wre27-event", eventSlug: SLUG, pinned: false, ...landingBody, kicker: "Registration" },
+  // On Summer Solstice 2027's home: the people already going to Solstice are the
+  // likeliest to stay on. Not pinned, so the App Home keeps a single WRE tile.
+  { id: "landing-wre27-ssol27", eventSlug: "summer-solstice-2027", pinned: false, ...landingBody, kicker: "Right after Solstice" },
 ];
 
 /* ----------------------------------------------------------- assertions */

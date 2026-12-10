@@ -13,13 +13,17 @@ That landing still works, but it reached people only through the Summer Solstice
 - **Registration**: <https://register.3ho.org/e/wre27/>, with
   `ref` / `utm_*` parameters (`utm_campaign=womens_renewal_2027`;
   `utm_medium=landing` on the landings, `events_list` on the event's catalog entry).
-- **Two landings** with the same content ([LANDINGS.md](LANDINGS.md)):
+- **Three landings** with the same content ([LANDINGS.md](LANDINGS.md)):
   - `landing-wre27`: scoped to Winter Solstice 2026 and **pinned**. It shows on
     the WSOL26 Event Home, where attendees spend December, and under *Featured* on
     the App Home.
   - `landing-wre27-event`: scoped to the WRE event itself, so its own Event Home
     also offers **Register today**. The Event Home has no registration button of
     its own.
+  - `landing-wre27-ssol27` (added 2026-12-10): scoped to Summer Solstice 2027,
+    kicker "Right after Solstice", not pinned, so the App Home keeps one WRE tile.
+    Imported alone with `THREEHO_SSA_Importer::upsert('landings', …)` after a dry
+    run; backup `~/db-backups/ssa-landing-before-wre27-ssol27-20261210.sql`.
 
 Content ships through the plugin (a WordPress plugin on www.3ho.org), so the event
 and its landings need no app release. The only app change is the Info catalog:
@@ -35,7 +39,7 @@ than cache v93 put all four pages under "More".
 | Source | <https://www.3ho.org/womans-renewal-experience-2027/>, read 2026-12-09 |
 | Script | [`scripts/wre27-event.mjs`](../scripts/wre27-event.mjs): hand transcription; asserts that the venue, teacher and category joins hold |
 | Fixture | `scripts/fixtures/womens-renewal-2027.json` (served by the mock); landings and catalog fields in `scripts/fixtures/home.json` |
-| Import files | `scripts/fixtures/csv/womens-renewal-2027-{program,teachers,venues,categories,infoPages}.csv`; `womens-renewal-2027-landings.production.json` (both landings, Winter slug already set to `winter-solstice-2026`) |
+| Import files | `scripts/fixtures/csv/womens-renewal-2027-{program,teachers,venues,categories,infoPages}.csv`; `womens-renewal-2027-landings.production.json` (all three landings, Winter slug already set to `winter-solstice-2026`) |
 
 ```bash
 node scripts/wre27-event.mjs                    # fixture + landings (bumps fixture version)
@@ -87,8 +91,8 @@ absolute URLs, which the plugin passes through untouched, so nothing goes into
 3. **Early Bird price and deadlines**: the registration page mentions Early Bird,
    but neither page has amounts. Once they are confirmed, the landing can show a
    "Rate" fact as in 2026.
-4. **Summer Solstice 2027**: when that event is created, add a third landing scoped
-   to it, like "After Solstice" in 2026.
+4. ~~**Summer Solstice 2027**: add a third landing scoped to it.~~ Done 2026-12-10
+   (`landing-wre27-ssol27`).
 
 ## In production (www.3ho.org)
 

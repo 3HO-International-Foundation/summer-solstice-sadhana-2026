@@ -59,8 +59,9 @@ Imported on 2026-12-09 over SSH, like WRE27 (see [WRE27.md](WRE27.md)):
 4. `wp ssa seed --dir=~/ssol27-seed-20261209 --event=summer-solstice-2027` → content version 2.
 5. `$wpdb->update` on `_OW9_ssa_event`: `status = active`, summary, cover.
 
-There is an older **draft** landing `womens-renewal-2027` scoped to this event. It was left as a
-draft; publishing it would show the WRE tile on this event's home.
+The Women's Renewal tile on this event's home is `landing-wre27-ssol27` (published 2026-12-10,
+see [WRE27.md](WRE27.md)). An older **draft** landing `womens-renewal-2027` is also scoped to this
+event, with outdated content; leave it a draft or delete it.
 
 ## Updating it
 

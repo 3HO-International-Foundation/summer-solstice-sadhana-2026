@@ -1,7 +1,7 @@
 {
   "_comment": "A Woman's Renewal Experience 2027 as an event of its own, transcribed from https://www.3ho.org/womans-renewal-experience-2027/ by scripts/wre27-event.mjs (reading decisions and open questions in docs/WRE27.md). Images are the 3ho.org Media Library files the page uses. Do not edit by hand: change the script and re-run it.",
   "ok": true,
-  "version": 2,
+  "version": 3,
   "event": {
     "slug": "womens-renewal-2027",
     "name": "A Woman's Renewal Experience 2027",
