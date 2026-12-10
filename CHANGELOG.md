@@ -10,6 +10,10 @@ ships, its `Unreleased` bullets move into a dated section below — newest on to
 
 ## [Unreleased]
 
+### Changed
+
+- **WSOL26 on-site program changes** (content only, no cache bump; fixture v18 → v19) — the nine cells the programming team marked red in the master sheet on 2026-12-09: Wednesday's Chris Maanas class to Inco Park and *IKYTA Time: Under the Tree*; on Sunday the Tree Pavilion holds the circles (*Men's Sacred Healing Circle*, *Women's Circle: The Grace Within*, *Tantric Integration Circle*) and Inco Park the classes (Morning Sadhana, Glandular Summit, Rejuvenate), and Sat Kirin Kaur's slot becomes *Stories of Inspiration: Maintaining Your Solstice Light* at the Churuata. Ids pinned. Imported into production on 2026-12-10 with `wp ssa seed` (content version 37). See [docs/WSOL26-PROGRAM.md](docs/WSOL26-PROGRAM.md).
+
 ### Added
 
 - **Women's Renewal tile on Summer Solstice 2027** (no app change, no cache bump) — a third WRE landing, `landing-wre27-ssol27`, scoped to `summer-solstice-2027` with the kicker "Right after Solstice" and not pinned, so the App Home keeps one WRE tile. Added to `scripts/wre27-event.mjs` (fixture v3) and imported into production on 2026-12-10.

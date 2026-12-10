@@ -36,7 +36,7 @@ The other tabs:
 | Artifact | Content |
 |---|---|
 | `scripts/wsol26-official-program.mjs` | The transcription: every session as code, with the reading decisions below. Run it to rewrite the fixture (it bumps `version`). |
-| `scripts/fixtures/wsol26.json` (v18) | `program` 93 items over Dec 15–21 (9 tagged "To be announced"), `venues` 24 (Inco Park promoted to a program venue, Tree Pavilion and Dining Hall added), `teachers` 17. |
+| `scripts/fixtures/wsol26.json` (v19) | `program` 93 items over Dec 15–21 (8 tagged "To be announced"), `venues` 24 (Inco Park promoted to a program venue, Tree Pavilion and Dining Hall added), `teachers` 17. |
 | `references/wsol26-teachers-production.json` | Snapshot of the 12 presenters production first carried (ids, names, name variants, bios, photos), so the fixture and the CSV reuse their ids. The other six come from the summer booklet data or the Teacher Needs tab (see the name table below). |
 | `scripts/fixtures/csv/wsol26-{program,venues,teachers}.csv` | What goes into **Event App → Import** (`npm run fixtures:csv -- wsol26`). |
 
@@ -86,7 +86,7 @@ How the cells were turned into items:
 - **Tuesday's Gurdwara** is one item, 2:00–5:30 PM, with its three parts and their times in
   the description.
 - **"SDI"** (Wed 11:15, Churuata) is now *Mera Man Loche: The Soul's Longing for the Guru*
-  with Sat Nam Kaur; **IKYTA Day** is with Rai Singh.
+  with Sat Nam Kaur; **IKYTA Time: Under the Tree** (was *IKYTA Day*) is with Rai Singh.
 - **WTY Monitors Meeting** (Wed, lunch row) and **WTY First Timers Meeting** (Wed, dinner
   row) are items over the meal hour: Monitors at Churuata, First Timers at Tantric Shelter
   (owner, 2026-10-29). The Monitors cell is merged Wed→Sun in the sheet; it is published for
@@ -175,6 +175,28 @@ app's web deployment, so they show in both places.
 - The Gurdwara set-up checklist and everything personal in Teacher Needs (emails, phones,
   lesson plans, equipment).
 
+## What changed on 2026-12-10
+
+After the team's on-site check, the owner marked nine cells of the General Program in red
+(Slack, 2026-12-09: "everything is highlighted red"; a new map was announced, not received
+yet). Fixture v18 → v19, still 93 items; four titles changed, ids pinned:
+
+- **Wed 9:45:** Chris Maanas at **Inco Park** (was Tree Pavilion; Sat Bir Singh stays at
+  Churuata). **Wed 11:15:** *IKYTA Time: Under the Tree* (was *IKYTA Day*), Tree Pavilion.
+- **Sun 9:45:** *Men's Sacred Healing Circle* (was *Men's Circle*; the cell's "scared" read
+  as "sacred") with Chief Open Heart at the **Tree Pavilion**; Satwant Singh's *Morning
+  Sadhana* at **Inco Park**.
+- **Sun 11:15:** *Women's Circle: The Grace Within* with Kiret Naam Kaur at the **Tree
+  Pavilion**; Dyal Gobinde's *Glandular Summit* at **Inco Park**.
+- **Sun 3:45:** Sat Kirin Kaur's slot is *Stories of Inspiration: Maintaining Your Solstice
+  Light* at the **Churuata** (no longer "To be announced"; no description sent); Shakta
+  Kaur's *Tantric Integration Circle* at the **Tree Pavilion**; Khushbir Singh's
+  *Rejuvenate* at **Inco Park**.
+
+Imported 2026-12-10 with `wp ssa seed` (the nine rows, upsert; content version 37). The
+public bundle then matched the fixture field by field, and the program page's cache was
+purged for that URL only (`$nginx_purger->purge_url()` via `wp eval`).
+
 ## What changed on 2026-11-23
 
 Not from the sheet: a list of 17 changes sent by the owner (fixture v14 → v15, still 93 items):
@@ -227,10 +249,9 @@ Read cell by cell against the 2026-10-29 copy (fixture v12 → v13, 92 → 93 it
 
 ## Open questions for the programming team
 
-1. **Sat Kirin Kaur's class** (Sunday 3:45 PM, Tree Pavilion, where *The Preserver* was;
-   Karuna is off the list since 2026-11-23). Published as *Workshop with Sat Kirin Kaur*,
-   tagged: send its title and description. Confirm too that Sat Kirin Kaur is Satkirin Kaur Khalsa (her summer
-   photo is used).
+1. **Sat Kirin Kaur's class** (Sunday 3:45 PM, Churuata since 2026-12-10): titled *Stories
+   of Inspiration: Maintaining Your Solstice Light*; still needs a description. Confirm too
+   that Sat Kirin Kaur is Satkirin Kaur Khalsa (her summer photo is used).
 2. **WTY hours.** Confirm start and end (published 8:00 AM–5:30 PM; 2025 ran to 6:00 PM).
 3. **Gurdwara on full days** at 6:15: the time label changed but the duration column still
    says 1 hr 15 min (6:00–7:15).
@@ -247,7 +268,7 @@ Read cell by cell against the 2026-10-29 copy (fixture v12 → v13, 92 → 93 it
 11. ~~**Rewiring Stress into Strength** venue~~: settled, Tantric Shelter (owner, 2026-11-24).
 12. **Sat Nam Rasayan** (Wed): one session 1:45–5:00 with a break, or two? And which title:
     the grid's or the form's.
-13. **IKYTA Day** (Wed 11:15): what the session is.
+13. **IKYTA Time: Under the Tree** (Wed 11:15): a description of the session.
 14. **Kids Camp** daily schedule (Youth camp tab is empty).
 15. **Profiles**: Kiret Naam Kaur (nothing yet); bios for Rai Singh, Shakta Kaur, Sat Kirin
     Kaur, Chief Open Heart and Karina Skye.

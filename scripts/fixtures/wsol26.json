@@ -1,7 +1,7 @@
 {
   "_comment": "Dummy WSOL26 bundle for local testing. Event metadata (name, dates, venue) and the White Tantric Yoga days (Dec 17-19) mirror the real registration system. The PROGRAM, VENUES and TEACHERS are the official Winter Solstice 2026 program as read from the programming team's master sheet, written by scripts/wsol26-official-program.mjs (reading decisions and open questions in docs/WSOL26-PROGRAM.md); items tagged 'To be announced' are the ones the sheet leaves open. Info pages and menus are interim. Venue map pins are measured on the real map artwork (references/winter-solstice-map-revised-v3.jpg, served by the mock as /photos/wsol26-map.jpg). Served by scripts/mock-backend.mjs and convertible to CSV with scripts/fixture-to-csv.mjs. See docs/CONTENT-MODEL.md.",
   "ok": true,
-  "version": 18,
+  "version": 19,
   "event": {
     "slug": "wsol26",
     "name": "Winter Solstice Sadhana Celebration 2026",
@@ -157,7 +157,7 @@
       "endTime": "11:00",
       "title": "Raising the Heart with our Inner Sun Power",
       "category": "Kriya and Meditation",
-      "location": "TREE PAVILION",
+      "location": "INCO PARK",
       "facilitator": "Chris Maanas",
       "description": "In these times, everyday is harder and harder to live following the heart in every situation, stress & busy lifestyle make our heart depleted & we are pushed to have our mind in control. We'll use the power of our inner sun activating and uplifting our heart, remembering the love we are."
     },
@@ -179,11 +179,11 @@
       "day": "Wednesday",
       "startTime": "11:15",
       "endTime": "12:30",
-      "title": "IKYTA Day",
+      "title": "IKYTA Time: Under the Tree",
       "category": "Workshop",
       "location": "TREE PAVILION",
       "facilitator": "Rai Singh",
-      "description": "International Kundalini Yoga Teachers Association (IKYTA) session."
+      "description": "International Kundalini Yoga Teachers Association (IKYTA) session, under the tree at the Tree Pavilion."
     },
     {
       "id": "2026-12-16-1115-mera-man-loche-the-soul-s-longing-for-the-guru",
@@ -775,9 +775,9 @@
       "day": "Sunday",
       "startTime": "09:45",
       "endTime": "11:00",
-      "title": "Men's Circle",
+      "title": "Men's Sacred Healing Circle",
       "category": "Community",
-      "location": "INCO PARK",
+      "location": "TREE PAVILION",
       "facilitator": "Chief Open Heart"
     },
     {
@@ -788,7 +788,7 @@
       "endTime": "11:00",
       "title": "Morning Sadhana: Developing a Daily Practice",
       "category": "Workshop",
-      "location": "TREE PAVILION",
+      "location": "INCO PARK",
       "facilitator": "Satwant Singh",
       "description": "This is an inspirational class where we discuss the various types of Sadhana (40, 90, 120, 1000 days, Amrit Vela Sadhana). The benefits and challenges of it, what it takes to develop a lifelong practice. The goal is to leave students inspired to commit to a daily practice."
     },
@@ -812,7 +812,7 @@
       "endTime": "12:30",
       "title": "Winter Solstice Glandular Summit",
       "category": "Kriya and Meditation",
-      "location": "TREE PAVILION",
+      "location": "INCO PARK",
       "facilitator": "Dyal Gobinde",
       "description": "Kundalini Yoga. Be on time and ready to work! Full class of Kundalini Yoga Kriyas to prime the endocrine glandular system in perfect alignment with the winter solstice to release and rebirth at the sacred junction of the year. Ending with an extended kriya to purify sushumna and experience shuniya."
     },
@@ -822,9 +822,9 @@
       "day": "Sunday",
       "startTime": "11:15",
       "endTime": "12:30",
-      "title": "Women's Circle",
+      "title": "Women's Circle: The Grace Within",
       "category": "Community",
-      "location": "INCO PARK",
+      "location": "TREE PAVILION",
       "facilitator": "Kiret Naam Kaur"
     },
     {
@@ -858,9 +858,20 @@
       "endTime": "17:00",
       "title": "Rejuvenate: Emotional Balance & Alertness",
       "category": "Kriya and Meditation",
-      "location": "CHURUATA",
+      "location": "INCO PARK",
       "facilitator": "Khushbir Singh",
       "description": "Yoga practice to stretch and exercise the body, regenerate nerves, adjust your rhythms and fine tune your frequency. A complete practice of a fun, challenging kriya, taught at full times, relaxation, and breath meditation with mantra. Love more fully, expand the universality of your personality!"
+    },
+    {
+      "id": "2026-12-20-1545-workshop-with-sat-kirin-kaur",
+      "date": "2026-12-20",
+      "day": "Sunday",
+      "startTime": "15:45",
+      "endTime": "17:00",
+      "title": "Stories of Inspiration: Maintaining Your Solstice Light",
+      "category": "Workshop",
+      "location": "CHURUATA",
+      "facilitator": "Sat Kirin Kaur"
     },
     {
       "id": "2026-12-20-1545-tantric-integration-circle",
@@ -870,24 +881,9 @@
       "endTime": "17:00",
       "title": "Tantric Integration Circle",
       "category": "Kriya and Meditation",
-      "location": "INCO PARK",
+      "location": "TREE PAVILION",
       "facilitator": "Shakta Kaur",
       "description": "Integrate the three days of White Tantric Yoga®."
-    },
-    {
-      "id": "2026-12-20-1545-workshop-with-sat-kirin-kaur",
-      "date": "2026-12-20",
-      "day": "Sunday",
-      "startTime": "15:45",
-      "endTime": "17:00",
-      "title": "Workshop with Sat Kirin Kaur",
-      "category": "Workshop",
-      "tags": [
-        "To be announced"
-      ],
-      "location": "TREE PAVILION",
-      "facilitator": "Sat Kirin Kaur",
-      "description": "Class title and details to be announced."
     },
     {
       "id": "2026-12-20-1700-rehras",

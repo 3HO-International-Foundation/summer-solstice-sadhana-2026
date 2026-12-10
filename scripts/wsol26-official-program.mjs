@@ -5,7 +5,8 @@
  * read from the programming team's master sheet:
  *
  *   https://docs.google.com/spreadsheets/d/11tzO-DOgjlLDLNno3ZAHHGvIB63RpCN8OQc6AU7pCEU
- *   ("Programming WSOL26 Team Master Doc", tab "General Program", read 2026-11-19;
+ *   ("Programming WSOL26 Team Master Doc", tab "General Program", read 2026-11-19 and,
+ *   for the on-site changes the team marked in red, 2026-12-10;
  *   class descriptions from its "Teacher Needs" tab. First read 2026-10-29 from the
  *   earlier copy 1i62hOJiy1rlJFBStv884FB2p6Kp_OYpN97QNPKMcvCU.)
  *
@@ -100,9 +101,8 @@ const MUSIC_JAM = "Enjoy an evening of devotional chanting mixed with original s
 const OPEN_MIC = "Following a featured musical performer of the night, the stage is open to those wanting to share their musical talents. Interested parties can contact Japa Kaur to schedule a slot.";
 const GONG = "Gong meditation and deep relaxation at the Churuata. Bring a blanket.";
 const GONG_TBA = `${GONG} To be confirmed for this evening.`;
-const IKYTA = "International Kundalini Yoga Teachers Association (IKYTA) session.";
+const IKYTA = "International Kundalini Yoga Teachers Association (IKYTA) session, under the tree at the Tree Pavilion.";
 const TANTRIC_INTEGRATION = "Integrate the three days of White Tantric Yoga®.";
-const SAT_KIRIN_CLASS = "Class title and details to be announced.";
 const CLOSING = "All camp together to close the Solstice, leading into Nagar Kirtan.";
 const NAGAR = "Kirtan procession through camp from the Closing Circle to the Gurdwara, where Rensabai begins at 8:00 PM.";
 const RENSABAI = "Rensabai Kirtan: musicians take turns singing Gurbani through the night, with Karina Skye, Livtar Singh, Japa Kaur and Sat Kiran.";
@@ -183,11 +183,12 @@ gurdwaraFullDay(d, GURD_AKHAND, "06:00");
 meal(d, "07:15", "08:15", "Breakfast");
 meditationKY(d);
 kids(d);
-// Venues swapped (owner, 2026-11-23): the sheet has Sat Bir Singh in the Churuata column.
-cls(d, "09:45", "11:00", "Raising the Heart with our Inner Sun Power", "Kriya and Meditation", TREE, CHRIS, { description: D_CHRIS });
+// Chris Maanas at Inco Park (sheet, marked red 2026-12-09, after the on-site check; he was at
+// the Tree Pavilion since the owner's swap of 2026-11-23). Sat Bir Singh stays at the Churuata.
+cls(d, "09:45", "11:00", "Raising the Heart with our Inner Sun Power", "Kriya and Meditation", INCO, CHRIS, { description: D_CHRIS });
 cls(d, "09:45", "11:00", "Understanding the Science and Research on Yoga", "Lecture", CHURUATA, SAT_BIR, { description: D_SAT_BIR });
 cls(d, "11:15", "12:30", "Mera Man Loche: The Soul's Longing for the Guru", "Mantras", CHURUATA, SAT_NAM, { description: D_SAT_NAM, language: "English / Spanish" }); // the slot the sheet first called "SDI"
-cls(d, "11:15", "12:30", "IKYTA Day", "Workshop", TREE, RAI, { description: IKYTA });
+cls(d, "11:15", "12:30", "IKYTA Time: Under the Tree", "Workshop", TREE, RAI, { id: `${d}-1115-ikyta-day`, description: IKYTA }); // was "IKYTA Day" (sheet, red 2026-12-09)
 meal(d, "12:30", "13:45", "Lunch", LUNCH);
 add(d, "12:30", "13:45", "WTY Monitors Meeting", { category: "White Tantric Yoga", location: DINING_HALL, description: MONITORS }); // "@ Dining Hall" (sheet; owner, 2026-11-23)
 cls(d, "13:45", "17:00", "Sat Nam Rasayan", "Meditation", TANTRIC, SIRI_SIMRAN, { description: SNR });
@@ -227,17 +228,20 @@ meal(d, "07:15", "08:15", "Breakfast");
 meditationKY(d);
 kids(d);
 cls(d, "09:45", "11:00", "Divine Mother: The Love That Holds Everything", "Kriya and Meditation", CHURUATA, DEVI, { description: D_DEVI });
-cls(d, "09:45", "11:00", "Morning Sadhana: Developing a Daily Practice", "Workshop", TREE, SATWANT, { description: D_SATWANT });
-cls(d, "09:45", "11:00", "Men's Circle", "Community", INCO, CHIEF);
+// On-site changes (sheet, marked red 2026-12-09): the Tree Pavilion now holds the circles and
+// Inco Park the classes, and two circles carry their full titles. Ids stay.
+cls(d, "09:45", "11:00", "Morning Sadhana: Developing a Daily Practice", "Workshop", INCO, SATWANT, { description: D_SATWANT });
+cls(d, "09:45", "11:00", "Men's Sacred Healing Circle", "Community", TREE, CHIEF, { id: `${d}-0945-men-s-circle` });
 cls(d, "11:15", "12:30", "Conscious Communication within Silence", "Meditation", CHURUATA, JOT_SIMRIT, { description: D_JOT });
-cls(d, "11:15", "12:30", "Winter Solstice Glandular Summit", "Kriya and Meditation", TREE, DYAL, { description: D_DYAL });
-cls(d, "11:15", "12:30", "Women's Circle", "Community", INCO, KIRET);
+cls(d, "11:15", "12:30", "Winter Solstice Glandular Summit", "Kriya and Meditation", INCO, DYAL, { description: D_DYAL });
+cls(d, "11:15", "12:30", "Women's Circle: The Grace Within", "Community", TREE, KIRET, { id: `${d}-1115-women-s-circle` });
 meal(d, "12:30", "13:45", "Lunch", LUNCH);
 cls(d, "13:45", "15:30", "Rewiring Stress into Strength", "Kriya and Meditation", TANTRIC, HARIDASS, { description: D_HARIDASS }); // Tantric Shelter, as the cell text says (owner, 2026-11-24; was Churuata since 2026-10-29)
-cls(d, "15:45", "17:00", "Rejuvenate: Emotional Balance & Alertness", "Kriya and Meditation", CHURUATA, KHUSHBIR, { description: D_KHUSHBIR });
-// The sheet now reads "Sat Kirin Kaur" where "The Preserver: Karuna" was (2026-11-19).
-cls(d, "15:45", "17:00", "Workshop with Sat Kirin Kaur", "Workshop", TREE, SAT_KIRIN, { description: SAT_KIRIN_CLASS, tags: TBA });
-cls(d, "15:45", "17:00", "Tantric Integration Circle", "Kriya and Meditation", INCO, SHAKTA, { description: TANTRIC_INTEGRATION });
+cls(d, "15:45", "17:00", "Rejuvenate: Emotional Balance & Alertness", "Kriya and Meditation", INCO, KHUSHBIR, { description: D_KHUSHBIR });
+// Sat Kirin Kaur's slot (where "The Preserver: Karuna" was until 2026-11-19) now has its title
+// and moves to the Churuata (sheet, red 2026-12-09). No class description was sent.
+cls(d, "15:45", "17:00", "Stories of Inspiration: Maintaining Your Solstice Light", "Workshop", CHURUATA, SAT_KIRIN, { id: `${d}-1545-workshop-with-sat-kirin-kaur` });
+cls(d, "15:45", "17:00", "Tantric Integration Circle", "Kriya and Meditation", TREE, SHAKTA, { description: TANTRIC_INTEGRATION });
 rehras(d);
 meal(d, "17:30", "18:30", "Dinner");
 add(d, "18:30", "19:30", "Closing Circle", { category: "Community", location: TANTRIC, description: CLOSING });
