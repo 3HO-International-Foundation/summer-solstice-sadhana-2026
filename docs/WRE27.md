@@ -90,20 +90,47 @@ absolute URLs, which the plugin passes through untouched, so nothing goes into
 4. **Summer Solstice 2027**: when that event is created, add a third landing scoped
    to it, like "After Solstice" in 2026.
 
-## Importing into production (www.3ho.org)
+## In production (www.3ho.org)
 
-1. *Event App → Events → Add*:
-   - Slug `womens-renewal-2027`, name as above, dates 2027-06-28 → 2027-06-30,
-     timezone `America/Denver`, location as in the fixture, status **active**.
-   - Summary as in `home.json`, cover `CR_36769.jpg` from the Media Library.
-   - Registration URL
-     `https://register.3ho.org/e/wre27/?ref=event_app&utm_source=event_app&utm_medium=events_list&utm_campaign=womens_renewal_2027`.
-   - Do **not** make it the current event: `events/current` must stay
-     `winter-solstice-2026`.
-2. *Event App → Import*, event `womens-renewal-2027`, **Add or update**,
-   *Validate only* first: categories, then venues, then teachers, then program,
-   then Info pages.
-3. *Import → Landings*: paste `womens-renewal-2027-landings.production.json`.
-4. Check `GET /wp-json/3ho-solstice/v1/home`. It must list the event with its
-   `registrationUrl` and both landings. Then open the app: Home → *Featured*, the
-   Winter Solstice Event Home tile, and the WRE event.
+**Imported 2026-12-09 over SSH with WP-CLI** (event id 5, content version 1),
+not through the wp-admin forms:
+
+```bash
+# the six JSON files from the fixture, Winter's slug already set for production
+scp program.json teachers.json venues.json categories.json info-pages.json landings.json \
+  3ho-prod:wre27-seed-20261209/
+ssh 3ho-prod
+cd ~/3ho.org
+wp ssa seed --dir="$HOME/wre27-seed-20261209" --event=womens-renewal-2027 \
+  --name="A Woman's Renewal Experience 2027" \
+  --location="Hacienda Guru Ram Das Ashram, Española, NM 87532" --timezone=America/Denver
+```
+
+- **Before writing**: each file was validated with
+  `THREEHO_SSA_Importer::upsert($type, 0, $items, true)` through `wp eval`, a dry
+  run. The `ssa_*` tables were backed up to
+  `~/db-backups/ssa-before-wre27-20261209.sql`.
+- **What the seed does**: it creates the event row (status active, dates from
+  the program) and imports the program, teachers, venues, categories, Info pages
+  and both landings. It creates the event first, so the landing scoped to it
+  validates.
+- **What it does not set**: the summary, cover image and registration URL. Those
+  were written with `$wpdb->update` on `ssa_event`, using the values in
+  `scripts/fixtures/home.json`.
+- **Checked afterwards**:
+  - `GET /home` lists the event with `registrationUrl` and its cover, plus both
+    landings.
+  - `GET /events/current` is still `winter-solstice-2026`.
+  - The bundle carries 31 sessions, 6 teachers, 3 venues and 4 Info pages.
+  - The web app on Vercel shows the event, the *Featured* tile and the tile on
+    the Winter Solstice Event Home.
+
+**Current event over time**: the plugin picks `events/current` by date. Winter
+leads until it ends on Dec 21. After that, the next active event to start takes
+over. That is Summer Solstice 2027 once it is set to active (it exists, archived,
+June 18–26), or this event until then.
+
+**To update the content**: change the script, run it, copy the JSON files again
+and re-run the same `wp ssa seed`. The seed upserts and bumps the content
+version. Add `--replace` to retire rows the files no longer carry. Landings can
+also be edited in *Event App → Landings*.
