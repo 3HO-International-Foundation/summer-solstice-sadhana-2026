@@ -63,6 +63,14 @@ The Women's Renewal tile on this event's home is `landing-wre27-ssol27` (publish
 see [WRE27.md](WRE27.md)). An older **draft** landing `womens-renewal-2027` is also scoped to this
 event, with outdated content; leave it a draft or delete it.
 
+
+**Ids re-keyed on 2026-12-11.** Venue and category ids are global keys in the plugin, and this
+event's first import used bare ones (`gurdwara`, `meal`, …), which took those rows away from
+the other events (WSOL26 lost three venues and eleven categories; see
+[WSOL26-PROGRAM.md](WSOL26-PROGRAM.md)). They are now `ssol27-…`; re-imported with Replace for
+event 4 (the old ids retired), content version bumped. Backup:
+`~/db-backups/ssa-before-rekey-20261211.sql`; files in `~/rekey-20261211/` on the server.
+
 ## Updating it
 
 When the real schedule arrives, replace the skeleton rather than patching it: the ids are

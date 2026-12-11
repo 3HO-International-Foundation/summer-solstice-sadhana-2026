@@ -7,12 +7,11 @@ campfire,CAMPFIRE,"Evening gatherings under the sky: storytelling, circles and t
 childrens-camp,CHILDREN'S CAMP,Youth and family program. Parents check children in and out.,30.2,79,#b8402f,6,,
 first-aid,FIRST AID,Medical help and the hospitality desk.,47.6,58.5,#c8322b,7,5,landmark
 kitchen,KITCHEN,,39.8,45.6,#f7c600,8,,landmark
-bazaar-yogi-tea,BAZAAR / YOGI TEA CAFÉ,Bazaar stalls and the Yogi Tea Café: Yogi Tea and evening music.,40.6,58.2,#f2d24b,9,,landmark
+bazaar-yogi-tea,BAZAAR / YOGI TEA CAFÉ,Bazaar stalls and the Yogi Tea Café: Yogi Tea and evening music.,39.9,56.8,#f2d24b,9,,landmark
 restrooms,RESTROOMS,,31.4,58.8,#2b4d8c,10,,landmark
 pool,POOL,,31.6,67.1,#4fb8d8,11,,landmark
 waterfront,WATERFRONT,Dock on the Natural Sarovar.,46.7,69.9,#8b5a2b,12,,landmark
-outdoor-kitchen,OUTDOOR KITCHEN,,71.5,68.5,#3f8f3a,13,,landmark
-office,OFFICE,Registration and the event office.,50.1,22.8,#9b2d22,14,,landmark
+office,REGISTRATION,"Registration and check-in, next to First Aid.",40.3,62.4,#9b2d22,14,,landmark
 camp-entrance,CAMP ENTRANCE,,29.4,10.5,#7a7a7a,15,,landmark
 parking-lot,PARKING LOT,,56.1,9.5,#4c9a3c,16,,landmark
 tent-camping,TENT CAMPING,,85.6,29.7,#5aa84a,17,,landmark
@@ -21,5 +20,6 @@ cabins-1-7,CABINS 1–7 & 30,,68.9,27.6,#4a8f3f,19,,landmark
 cabins-8-13,CABINS 8–13,,72.9,47.6,#4a8f3f,20,,landmark
 cabins-14-20,CABINS 14–20,,52.5,46.9,#4a8f3f,21,,landmark
 cabins-21-28,CABINS 21–28,,19.9,83.7,#4a8f3f,22,,landmark
-tree-pavilion,TREE PAVILION,Open-air pavilion under the trees for workshops. Location on the map to be confirmed.,,,,,,venue
+tree-pavilion,TREE PAVILION,"Open-air pavilion under the trees, past the Churuata, for workshops and circles.",71.7,68.7,#3f8f3a,13,,venue
 dining-hall,DINING HALL,"Guru Ka Langar and all meals, in the Kitchen building next to the Bazaar / Yogi Tea Café.",38,51.4,#f7c600,23,,venue
+campers-restroom,CAMPER'S RESTROOM & SHOWERS,"Restrooms and showers for campers, above cabins 18–20.",46.8,41.6,#3a3a3a,24,,landmark

@@ -138,3 +138,10 @@ June 18–26), or this event until then.
 and re-run the same `wp ssa seed`. The seed upserts and bumps the content
 version. Add `--replace` to retire rows the files no longer carry. Landings can
 also be edited in *Event App → Landings*.
+
+**Ids re-keyed on 2026-12-11.** Venue and category ids are global keys in the plugin, and this
+event's first import used bare ones (`gurdwara`, `meal`, …), which took those rows away from
+the other events (WSOL26 lost three venues and eleven categories; see
+[WSOL26-PROGRAM.md](WSOL26-PROGRAM.md)). They are now `wre27-…`; re-imported with Replace for
+event 5 (the old ids retired), content version bumped. Backup:
+`~/db-backups/ssa-before-rekey-20261211.sql`; files in `~/rekey-20261211/` on the server.

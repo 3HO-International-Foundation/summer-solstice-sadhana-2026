@@ -38,7 +38,11 @@ const TREE = "TREE PAVILION";
 const INCO = "INCO PARK";
 const KIDS = "CHILDREN'S CAMP";
 const YOGI_TEA = "BAZAAR / YOGI TEA CAFÉ"; // was "BAZAAR / YOGI TEA" (owner, 2026-11-23)
-const OFFICE = "OFFICE";
+// The registration desk (Kiret Naam's map of 2026-12-10, after the site visit): next to
+// First Aid, below the Bazaar / Yogi Tea Café. The red building at the top, which the v3
+// artwork labelled OFFICE, carries no label on the new map. Same venue id (`office`), so the
+// import renames and moves the pin in place.
+const OFFICE = "REGISTRATION";
 // Where Guru Ka Langar and every meal is served (owner, 2026-11-23): the Dining Hall, in
 // the Kitchen building. The map artwork labels that yellow block "KITCHEN" only; the team's
 // newer map puts KITCHEN in its top part and DINING HALL in the lower part, so the pins
@@ -269,7 +273,7 @@ if (new Set(items.map((i) => i.id)).size !== items.length) throw new Error("dupl
 const fixture = JSON.parse(readFileSync(FIXTURE, "utf8"));
 
 // Venues: Inco Park hosts circles now (was a map-only landmark); Tree Pavilion
-// is new and not on the map artwork yet (no mapPoint → listed, not drawn).
+// is new (pinned below, from the 2026-12-10 map).
 const inco = fixture.venues.find((v) => v.id === "inco-park");
 if (!inco) throw new Error("fixture has no inco-park venue");
 inco.kind = "venue";
@@ -302,6 +306,27 @@ if (!kitchen) throw new Error("fixture has no kitchen venue");
 kitchen.mapPoint = { x: 39.8, y: 45.6 };
 fixture.venues = fixture.venues.filter((v) => v.id !== "dining-hall");
 fixture.venues.push({ id: "dining-hall", name: DINING_HALL, description: "Guru Ka Langar and all meals, in the Kitchen building next to the Bazaar / Yogi Tea Café.", mapPoint: { x: 38.0, y: 51.4 }, color: "#f7c600", number: 23, kind: "venue" });
+
+// Kiret Naam's map of 2026-12-10 (references/winter-solstice-map-revised-v4.jpg, same 1496×1051
+// frame as v3, so every other pin stays where it was):
+// - REGISTRATION is the label beside First Aid (the `office` venue, renamed above); the Bazaar
+//   pin moves to the top of its label so the two 48 px targets do not overlap.
+// - The Tree Pavilion is drawn ("PAVILLION TREE" on the artwork) where v3 had OUTDOOR KITCHEN,
+//   which the new map no longer shows: the Tree Pavilion takes that pin, the Outdoor Kitchen goes.
+// - CAMPER'S RESTROOM & SHOWERS is new, above cabins 18–20.
+const office = fixture.venues.find((v) => v.id === "office");
+if (!office) throw new Error("fixture has no office venue");
+office.name = OFFICE;
+office.description = "Registration and check-in, next to First Aid.";
+office.mapPoint = { x: 40.3, y: 62.4 };
+yogiTea.mapPoint = { x: 39.9, y: 56.8 };
+const tree = fixture.venues.find((v) => v.id === "tree-pavilion");
+tree.description = "Open-air pavilion under the trees, past the Churuata, for workshops and circles.";
+tree.mapPoint = { x: 71.7, y: 68.7 };
+tree.color = "#3f8f3a";
+tree.number = 13;
+fixture.venues = fixture.venues.filter((v) => v.id !== "outdoor-kitchen" && v.id !== "campers-restroom");
+fixture.venues.push({ id: "campers-restroom", name: "CAMPER'S RESTROOM & SHOWERS", description: "Restrooms and showers for campers, above cabins 18–20.", mapPoint: { x: 46.8, y: 41.6 }, color: "#3a3a3a", number: 24, kind: "landmark" });
 
 // Teachers: the 12 presenters production first carried (same ids, so the CSV
 // updates rather than duplicates), the ones the sheet names that the summer
@@ -350,7 +375,7 @@ for (const item of items) {
 items.sort((a, b) => a.date.localeCompare(b.date) || a.startTime.localeCompare(b.startTime) || (a.endTime ?? "").localeCompare(b.endTime ?? "") || a.title.localeCompare(b.title));
 fixture.program = items;
 fixture.version = (fixture.version ?? 0) + 1;
-fixture._comment = "Dummy WSOL26 bundle for local testing. Event metadata (name, dates, venue) and the White Tantric Yoga days (Dec 17-19) mirror the real registration system. The PROGRAM, VENUES and TEACHERS are the official Winter Solstice 2026 program as read from the programming team's master sheet, written by scripts/wsol26-official-program.mjs (reading decisions and open questions in docs/WSOL26-PROGRAM.md); items tagged 'To be announced' are the ones the sheet leaves open. Info pages and menus are interim. Venue map pins are measured on the real map artwork (references/winter-solstice-map-revised-v3.jpg, served by the mock as /photos/wsol26-map.jpg). Served by scripts/mock-backend.mjs and convertible to CSV with scripts/fixture-to-csv.mjs. See docs/CONTENT-MODEL.md.";
+fixture._comment = "Dummy WSOL26 bundle for local testing. Event metadata (name, dates, venue) and the White Tantric Yoga days (Dec 17-19) mirror the real registration system. The PROGRAM, VENUES and TEACHERS are the official Winter Solstice 2026 program as read from the programming team's master sheet, written by scripts/wsol26-official-program.mjs (reading decisions and open questions in docs/WSOL26-PROGRAM.md); items tagged 'To be announced' are the ones the sheet leaves open. Info pages and menus are interim. Venue map pins are measured on the real map artwork (references/winter-solstice-map-revised-v4.jpg, served by the mock as /photos/wsol26-map.jpg). Served by scripts/mock-backend.mjs and convertible to CSV with scripts/fixture-to-csv.mjs. See docs/CONTENT-MODEL.md.";
 
 writeFileSync(FIXTURE, `${JSON.stringify(fixture, null, 2)}\n`);
 

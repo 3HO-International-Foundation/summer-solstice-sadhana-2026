@@ -39,6 +39,11 @@ const REGISTER = "https://register.3ho.org/e/ssol27/?src=event_app";
 const COVER = "https://register.3ho.org/wp-content/uploads/2026/12/ssol27-sadhana-celebration-2027-1024x663.webp";
 
 /* ---------------------------------------------------------------- venues */
+// Ids carry the event's prefix: venue and category ids are global keys in the
+// 3ho.org plugin, so a bare "gurdwara" or "meal" written for this event took the
+// row away from every other event that had it (WSOL26 lost its Tantric Shelter,
+// Gurdwara, Dining Hall and 11 categories this way on 2026-12-10). Filters match
+// on name, so the prefix is never shown.
 const TANTRIC = "Tantric Shelter";
 const ATMA = "Atma Shelter";
 const DINING = "Dining Hall";
@@ -46,25 +51,25 @@ const GURDWARA = "Gurdwara";
 
 const venues = [
   {
-    id: "tantric-shelter",
+    id: "ssol27-tantric-shelter",
     name: TANTRIC,
     description: "The main shelter: Aquarian Sadhana, morning Gurdwara, all-camp gatherings and White Tantric Yoga®.",
     kind: "venue",
   },
   {
-    id: "atma-shelter",
+    id: "ssol27-atma-shelter",
     name: ATMA,
     description: "Workshops and classes during the day, gong and deep relaxation in the evening.",
     kind: "venue",
   },
   {
-    id: "dining-hall",
+    id: "ssol27-dining-hall",
     name: DINING,
     description: "Registration on arrival day, meals, and the Yogi Tea Cafe in the evenings.",
     kind: "venue",
   },
   {
-    id: "gurdwara",
+    id: "ssol27-gurdwara",
     name: GURDWARA,
     description: "Evening Rehras every day of camp.",
     kind: "venue",
@@ -94,7 +99,7 @@ const slugify = (text) =>
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/(^-|-$)/g, "");
 
-const categories = Object.values(C).map((name) => ({ id: slugify(name), name }));
+const categories = Object.values(C).map((name) => ({ id: `ssol27-${slugify(name)}`, name }));
 
 /* ---------------------------------------------------------------- program */
 const DAYS = {

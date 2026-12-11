@@ -1,7 +1,7 @@
 {
   "_comment": "A Woman's Renewal Experience 2027 as an event of its own, transcribed from https://www.3ho.org/womans-renewal-experience-2027/ by scripts/wre27-event.mjs (reading decisions and open questions in docs/WRE27.md). Images are the 3ho.org Media Library files the page uses. Do not edit by hand: change the script and re-run it.",
   "ok": true,
-  "version": 3,
+  "version": 4,
   "event": {
     "slug": "womens-renewal-2027",
     "name": "A Woman's Renewal Experience 2027",
@@ -445,19 +445,19 @@
   ],
   "venues": [
     {
-      "id": "gurdwara",
+      "id": "wre27-gurdwara",
       "name": "GURDWARA",
       "description": "The Gurdwara of Hacienda Guru Ram Das Ashram: morning Sadhana and the Gurdwara program.",
       "kind": "venue"
     },
     {
-      "id": "langar-hall",
+      "id": "wre27-langar-hall",
       "name": "LANGAR HALL",
       "description": "Check-in and our classroom for the whole experience. Breakfast is served just outside.",
       "kind": "venue"
     },
     {
-      "id": "ashram-main-entrance",
+      "id": "wre27-ashram-main-entrance",
       "name": "ASHRAM MAIN ENTRANCE",
       "description": "Meeting point for the morning Breath & Grounding Walk, outside the main entrance of the ashram.",
       "kind": "landmark"
@@ -465,35 +465,35 @@
   ],
   "categories": [
     {
-      "id": "sadhana",
+      "id": "wre27-sadhana",
       "name": "Sadhana"
     },
     {
-      "id": "gurdwara",
+      "id": "wre27-gurdwara",
       "name": "Gurdwara"
     },
     {
-      "id": "breathwalk",
+      "id": "wre27-breathwalk",
       "name": "Breathwalk"
     },
     {
-      "id": "meal",
+      "id": "wre27-meal",
       "name": "Meal"
     },
     {
-      "id": "logistics",
+      "id": "wre27-logistics",
       "name": "Logistics"
     },
     {
-      "id": "class",
+      "id": "wre27-class",
       "name": "Class"
     },
     {
-      "id": "women-s-circle",
+      "id": "wre27-women-s-circle",
       "name": "Women's Circle"
     },
     {
-      "id": "chant-night",
+      "id": "wre27-chant-night",
       "name": "Chant Night"
     }
   ],

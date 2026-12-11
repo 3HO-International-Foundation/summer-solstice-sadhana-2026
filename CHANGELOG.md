@@ -12,6 +12,8 @@ ships, its `Unreleased` bullets move into a dated section below — newest on to
 
 ### Changed
 
+- **WSOL26 map from Kiret Naam's site visit** (content only, no cache bump; fixture v19 → v20) — `references/winter-solstice-map-revised-v4.jpg` (same 1496×1051 frame): Office becomes REGISTRATION beside First Aid (the arrival session follows), the Tree Pavilion is pinned where the Outdoor Kitchen was (removed), Camper's Restroom & Showers added, the Bazaar pin nudged up. Published on www.3ho.org on 2026-12-11 as event 3's `map_image` with venues and categories re-imported (content version 39). See [docs/WSOL26-PROGRAM.md](docs/WSOL26-PROGRAM.md).
+
 - **WSOL26 on-site program changes** (content only, no cache bump; fixture v18 → v19) — the nine cells the programming team marked red in the master sheet on 2026-12-09: Wednesday's Chris Maanas class to Inco Park and *IKYTA Time: Under the Tree*; on Sunday the Tree Pavilion holds the circles (*Men's Sacred Healing Circle*, *Women's Circle: The Grace Within*, *Tantric Integration Circle*) and Inco Park the classes (Morning Sadhana, Glandular Summit, Rejuvenate), and Sat Kirin Kaur's slot becomes *Stories of Inspiration: Maintaining Your Solstice Light* at the Churuata. Ids pinned. Imported into production on 2026-12-10 with `wp ssa seed` (content version 37). See [docs/WSOL26-PROGRAM.md](docs/WSOL26-PROGRAM.md).
 
 ### Added
@@ -70,6 +72,8 @@ ships, its `Unreleased` bullets move into a dated section below — newest on to
   them.
 
 ### Fixed
+
+- **WSOL26 had lost 11 categories and 3 venues in production** — venue and category ids are global keys in the 3ho.org plugin, so the Women's Renewal 2027 and Summer Solstice 2027 imports (bare ids such as `gurdwara`, `meal`) took those rows from WSOL26: 85 of 93 sessions named a category its bundle no longer carried, 41 had no venue. Restored on 2026-12-11; `scripts/ssol27-skeleton.mjs` and `scripts/wre27-event.mjs` now prefix their ids (`ssol27-…`, `wre27-…`), both re-imported with Replace (SSOL27 content version 4, WRE27 2). The plugin still lets an import take another event's id: open.
 
 - **Xcode warning "The image set 'Splash' has 3 unassigned children"**: removed
   the three `splash-2732x2732*.png` left over from the Capacitor template in

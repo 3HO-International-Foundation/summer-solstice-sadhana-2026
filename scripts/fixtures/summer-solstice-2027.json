@@ -1,7 +1,7 @@
 {
   "_comment": "Summer Solstice Sadhana 2027 preliminary skeleton: the 2026 camp rhythm on the 2027 dates, no teachers yet. Built by scripts/ssol27-skeleton.mjs (decisions in docs/SSOL27.md). Do not edit by hand: change the script and re-run it.",
   "ok": true,
-  "version": 1,
+  "version": 2,
   "event": {
     "slug": "summer-solstice-2027",
     "name": "Summer Solstice Sadhana 2027",
@@ -1240,25 +1240,25 @@
   "teachers": [],
   "venues": [
     {
-      "id": "tantric-shelter",
+      "id": "ssol27-tantric-shelter",
       "name": "Tantric Shelter",
       "description": "The main shelter: Aquarian Sadhana, morning Gurdwara, all-camp gatherings and White Tantric Yoga®.",
       "kind": "venue"
     },
     {
-      "id": "atma-shelter",
+      "id": "ssol27-atma-shelter",
       "name": "Atma Shelter",
       "description": "Workshops and classes during the day, gong and deep relaxation in the evening.",
       "kind": "venue"
     },
     {
-      "id": "dining-hall",
+      "id": "ssol27-dining-hall",
       "name": "Dining Hall",
       "description": "Registration on arrival day, meals, and the Yogi Tea Cafe in the evenings.",
       "kind": "venue"
     },
     {
-      "id": "gurdwara",
+      "id": "ssol27-gurdwara",
       "name": "Gurdwara",
       "description": "Evening Rehras every day of camp.",
       "kind": "venue"
@@ -1266,47 +1266,47 @@
   ],
   "categories": [
     {
-      "id": "logistics",
+      "id": "ssol27-logistics",
       "name": "Logistics"
     },
     {
-      "id": "meal",
+      "id": "ssol27-meal",
       "name": "Meal"
     },
     {
-      "id": "sadhana",
+      "id": "ssol27-sadhana",
       "name": "Sadhana"
     },
     {
-      "id": "gurdwara",
+      "id": "ssol27-gurdwara",
       "name": "Gurdwara"
     },
     {
-      "id": "meditation",
+      "id": "ssol27-meditation",
       "name": "Meditation"
     },
     {
-      "id": "community",
+      "id": "ssol27-community",
       "name": "Community"
     },
     {
-      "id": "service",
+      "id": "ssol27-service",
       "name": "Service"
     },
     {
-      "id": "music",
+      "id": "ssol27-music",
       "name": "Music"
     },
     {
-      "id": "workshop",
+      "id": "ssol27-workshop",
       "name": "Workshop"
     },
     {
-      "id": "kriya-and-meditation",
+      "id": "ssol27-kriya-and-meditation",
       "name": "Kriya and Meditation"
     },
     {
-      "id": "white-tantric-yoga",
+      "id": "ssol27-white-tantric-yoga",
       "name": "White Tantric Yoga"
     }
   ],

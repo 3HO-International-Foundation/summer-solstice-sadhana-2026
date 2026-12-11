@@ -36,7 +36,7 @@ The other tabs:
 | Artifact | Content |
 |---|---|
 | `scripts/wsol26-official-program.mjs` | The transcription: every session as code, with the reading decisions below. Run it to rewrite the fixture (it bumps `version`). |
-| `scripts/fixtures/wsol26.json` (v19) | `program` 93 items over Dec 15–21 (8 tagged "To be announced"), `venues` 24 (Inco Park promoted to a program venue, Tree Pavilion and Dining Hall added), `teachers` 17. |
+| `scripts/fixtures/wsol26.json` (v20) | `program` 93 items over Dec 15–21 (8 tagged "To be announced"), `venues` 24 (Inco Park promoted to a program venue, Tree Pavilion, Dining Hall and Camper's Restroom added, Office renamed Registration, Outdoor Kitchen removed), `teachers` 17. |
 | `references/wsol26-teachers-production.json` | Snapshot of the 12 presenters production first carried (ids, names, name variants, bios, photos), so the fixture and the CSV reuse their ids. The other six come from the summer booklet data or the Teacher Needs tab (see the name table below). |
 | `scripts/fixtures/csv/wsol26-{program,venues,teachers}.csv` | What goes into **Event App → Import** (`npm run fixtures:csv -- wsol26`). |
 
@@ -175,6 +175,42 @@ app's web deployment, so they show in both places.
 - The Gurdwara set-up checklist and everything personal in Teacher Needs (emails, phones,
   lesson plans, equipment).
 
+## What changed on 2026-12-11: the new map, and the rows other events had taken
+
+**The map.** Kiret Naam Kaur sent the map after the site visit (`#wsol26`, 2026-12-10):
+`references/wsol26-map-kiret-naam-2026-12-10.png`, published as
+`references/winter-solstice-map-revised-v4.jpg` (1496×1051, the same frame as v3, so every pin that
+did not move kept its coordinates). Fixture v19 → v20:
+
+- **REGISTRATION** (pin 14, id `office`): the new map puts the registration desk next to First
+  Aid, below the Bazaar / Yogi Tea Café; the red building at the top that v3 labelled OFFICE has
+  no label now. Renamed and moved in place; *Arrival & Registration* on Tuesday points there.
+  The Bazaar / Yogi Tea Café pin moved to the top of its label so the two do not overlap.
+- **TREE PAVILION** pinned (13): the new map draws "PAVILLION TREE" where v3 had OUTDOOR KITCHEN.
+- **OUTDOOR KITCHEN** removed (no longer on the map).
+- **CAMPER'S RESTROOM & SHOWERS** new (24), above cabins 18–20.
+- Not pinned: cabin 29, "The L", the Y circles, the accessible-entrance sign. Cabins 21–28
+  keep their pin although the new map does not number them.
+
+Production: the image is attachment 104945 on www.3ho.org
+(`/wp-content/uploads/2026/12/winter-solstice-map-revised-v4.jpg`), set as event 3's
+`map_image`; venues and categories re-imported for event 3 with Replace (24 venues, 14
+categories, the Outdoor Kitchen retired) and the arrival session re-imported; content version
+37 → 39. Backup: `~/db-backups/ssa-before-wsol26-map-v4-20261211.sql`. Scripts and files in
+`~/wsol26-map-v4-20261211/` on the server.
+
+**The rows other events had taken.** Venue and category ids are **global keys** in the plugin
+(`ssa_venue.id`, `ssa_category.id`), and the importer writes with `REPLACE`, which moves a row
+to whichever event wrote it last. The Women's Renewal 2027 and Summer Solstice 2027 imports
+(2026-12-09/10) used bare ids — `tantric-shelter`, `gurdwara`, `dining-hall`, `meal`,
+`sadhana`… — so on 2026-12-11 the live WSOL26 bundle had **3 of its 14 categories** (85 of
+93 sessions naming a category it no longer carried) and no Tantric Shelter, Gurdwara or
+Dining Hall (41 sessions without a venue). The re-import above took them back; SSOL27 and WRE27
+now prefix their ids (`ssol27-…`, `wre27-…`, see [SSOL27.md](SSOL27.md) and
+[WRE27.md](WRE27.md)). The archived events (winter-solstice-2025, summer-solstice-2026) lost
+their rows the same way long ago and were left as they are. The plugin fix — refuse, or scope by
+event, an id another event owns — is open (3ho.org repo).
+
 ## What changed on 2026-12-10
 
 After the team's on-site check, the owner marked nine cells of the General Program in red
@@ -272,7 +308,7 @@ Read cell by cell against the 2026-10-29 copy (fixture v12 → v13, 92 → 93 it
 14. **Kids Camp** daily schedule (Youth camp tab is empty).
 15. **Profiles**: Kiret Naam Kaur (nothing yet); bios for Rai Singh, Shakta Kaur, Sat Kirin
     Kaur, Chief Open Heart and Karina Skye.
-16. **Tree Pavilion**: where it is on the map. (The Dining Hall is pinned since 2026-11-23.)
+16. ~~**Tree Pavilion**: where it is on the map~~: pinned from the 2026-12-10 map.
 17. A loose note ": Chris Maanas - Meditation" is still not placed anywhere.
 
 ## Importing into production

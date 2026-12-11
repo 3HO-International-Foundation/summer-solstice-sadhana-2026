@@ -47,7 +47,7 @@ import { fileURLToPath } from "node:url";
 const PORT = Number(process.env.PORT) || 3999;
 const BASE = `http://localhost:${PORT}`;
 const FIXTURES_DIR = join(dirname(fileURLToPath(import.meta.url)), "fixtures");
-const WSOL26_MAP_JPG = join(dirname(fileURLToPath(import.meta.url)), "..", "references", "winter-solstice-map-revised-v3.jpg");
+const WSOL26_MAP_JPG = join(dirname(fileURLToPath(import.meta.url)), "..", "references", "winter-solstice-map-revised-v4.jpg");
 
 /**
  * Load scripts/fixtures/<slug>.json fresh on every request, so editing a

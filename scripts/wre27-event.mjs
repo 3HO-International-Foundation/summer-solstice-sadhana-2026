@@ -52,25 +52,30 @@ const IMG = {
 };
 
 /* ---------------------------------------------------------------- venues */
+// Ids carry the event's prefix: venue and category ids are global keys in the
+// 3ho.org plugin, so a bare "gurdwara" or "meal" written for this event took the
+// row away from every other event that had it (WSOL26 lost its Tantric Shelter,
+// Gurdwara, Dining Hall and 11 categories this way on 2026-12-10). Filters match
+// on name, so the prefix is never shown.
 const GURDWARA = "GURDWARA";
 const LANGAR = "LANGAR HALL";
 const ENTRANCE = "ASHRAM MAIN ENTRANCE";
 
 const venues = [
   {
-    id: "gurdwara",
+    id: "wre27-gurdwara",
     name: GURDWARA,
     description: "The Gurdwara of Hacienda Guru Ram Das Ashram: morning Sadhana and the Gurdwara program.",
     kind: "venue",
   },
   {
-    id: "langar-hall",
+    id: "wre27-langar-hall",
     name: LANGAR,
     description: "Check-in and our classroom for the whole experience. Breakfast is served just outside.",
     kind: "venue",
   },
   {
-    id: "ashram-main-entrance",
+    id: "wre27-ashram-main-entrance",
     name: ENTRANCE,
     description: "Meeting point for the morning Breath & Grounding Walk, outside the main entrance of the ashram.",
     kind: "landmark",
@@ -168,7 +173,7 @@ const C = {
   chant: "Chant Night",
 };
 const categories = Object.values(C).map((name) => ({
-  id: name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, ""),
+  id: `wre27-${name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "")}`,
   name,
 }));
 
