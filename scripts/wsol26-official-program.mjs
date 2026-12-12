@@ -328,6 +328,28 @@ tree.number = 13;
 fixture.venues = fixture.venues.filter((v) => v.id !== "outdoor-kitchen" && v.id !== "campers-restroom");
 fixture.venues.push({ id: "campers-restroom", name: "CAMPER'S RESTROOM & SHOWERS", description: "Restrooms and showers for campers, above cabins 18–20.", mapPoint: { x: 46.8, y: 41.6 }, color: "#3a3a3a", number: 24, kind: "landmark" });
 
+// Kiret Naam's map of 2026-12-12 (references/winter-solstice-map-revised-v5.jpg, the v4 drawing
+// with additions, same frame, so every pin above stays where it was):
+// - the parking field at the top, a drop-off zone, accessible and senior parking, a restroom
+//   between the Dining Hall and the Bazaar, and "THE L" (two roofed spaces in an L shape that can
+//   stand in for Inco Park when it is too sunny);
+// - the Bazaar, Registration and the Yogi Tea Café are one space (said in both descriptions);
+// - the purple circles are yurts that are not in use, Cabin 29 is housing and the red cabin once
+//   labelled Office is not used: none of them gets a pin.
+yogiTea.description = "Bazaar stalls and the Yogi Tea Café: Yogi Tea and evening music. Same space as Registration.";
+office.description = "Registration and check-in, in the same space as the Bazaar and the Yogi Tea Café, next to First Aid.";
+const MAP_V5 = [
+  { id: "drop-off-zone", name: "DROP-OFF ZONE", description: "Temporary stop for safe and easy drop-off and pick-up, beside the Kitchen.", mapPoint: { x: 33.5, y: 44.2 }, color: "#1d4e89", number: 25, kind: "landmark" },
+  { id: "dining-hall-restroom", name: "DINING HALL RESTROOM", description: "Restroom between the Dining Hall and the Bazaar / Yogi Tea Café.", mapPoint: { x: 41.5, y: 53.5 }, color: "#2b4d8c", number: 26, kind: "landmark" },
+  { id: "accessible-parking-inco", name: "ACCESSIBLE PARKING · INCO PARK", description: "Reserved for people with disabilities or reduced mobility, beside the Camper's Restroom & Showers.", mapPoint: { x: 40.5, y: 40.5 }, color: "#e8893c", number: 27, kind: "landmark" },
+  { id: "accessible-parking-cabins", name: "ACCESSIBLE PARKING · CABINS 10–11", description: "Reserved for people with disabilities or reduced mobility, across from cabins 10–11.", mapPoint: { x: 66.2, y: 46.2 }, color: "#e8893c", number: 28, kind: "landmark" },
+  { id: "senior-parking-entrance", name: "SENIOR PARKING · ENTRANCE", description: "For older adults who can walk but need a shorter distance, near the camp entrance.", mapPoint: { x: 32.5, y: 27.4 }, color: "#1f5fa8", number: 29, kind: "landmark" },
+  { id: "senior-parking-cabins", name: "SENIOR PARKING · CABINS 12–13", description: "For older adults who can walk but need a shorter distance, beside cabins 12–13.", mapPoint: { x: 72.4, y: 52.2 }, color: "#1f5fa8", number: 30, kind: "landmark" },
+  { id: "the-l", name: "THE L", description: "Two roofed spaces in an L shape past the parking field; they can stand in for Inco Park when it is too sunny.", mapPoint: { x: 74.2, y: 13.3 }, color: "#2f8fe0", number: 31, kind: "landmark" },
+];
+const mapV5Ids = new Set(MAP_V5.map((v) => v.id));
+fixture.venues = fixture.venues.filter((v) => !mapV5Ids.has(v.id)).concat(MAP_V5);
+
 // Teachers: the 12 presenters production first carried (same ids, so the CSV
 // updates rather than duplicates), the ones the sheet names that the summer
 // booklet data already knows, and the new ones from the Teacher Needs tab.
@@ -375,7 +397,7 @@ for (const item of items) {
 items.sort((a, b) => a.date.localeCompare(b.date) || a.startTime.localeCompare(b.startTime) || (a.endTime ?? "").localeCompare(b.endTime ?? "") || a.title.localeCompare(b.title));
 fixture.program = items;
 fixture.version = (fixture.version ?? 0) + 1;
-fixture._comment = "Dummy WSOL26 bundle for local testing. Event metadata (name, dates, venue) and the White Tantric Yoga days (Dec 17-19) mirror the real registration system. The PROGRAM, VENUES and TEACHERS are the official Winter Solstice 2026 program as read from the programming team's master sheet, written by scripts/wsol26-official-program.mjs (reading decisions and open questions in docs/WSOL26-PROGRAM.md); items tagged 'To be announced' are the ones the sheet leaves open. Info pages and menus are interim. Venue map pins are measured on the real map artwork (references/winter-solstice-map-revised-v4.jpg, served by the mock as /photos/wsol26-map.jpg). Served by scripts/mock-backend.mjs and convertible to CSV with scripts/fixture-to-csv.mjs. See docs/CONTENT-MODEL.md.";
+fixture._comment = "Dummy WSOL26 bundle for local testing. Event metadata (name, dates, venue) and the White Tantric Yoga days (Dec 17-19) mirror the real registration system. The PROGRAM, VENUES and TEACHERS are the official Winter Solstice 2026 program as read from the programming team's master sheet, written by scripts/wsol26-official-program.mjs (reading decisions and open questions in docs/WSOL26-PROGRAM.md); items tagged 'To be announced' are the ones the sheet leaves open. Info pages and menus are interim. Venue map pins are measured on the real map artwork (references/winter-solstice-map-revised-v5.jpg, served by the mock as /photos/wsol26-map.jpg). Served by scripts/mock-backend.mjs and convertible to CSV with scripts/fixture-to-csv.mjs. See docs/CONTENT-MODEL.md.";
 
 writeFileSync(FIXTURE, `${JSON.stringify(fixture, null, 2)}\n`);
 

@@ -36,7 +36,7 @@ The other tabs:
 | Artifact | Content |
 |---|---|
 | `scripts/wsol26-official-program.mjs` | The transcription: every session as code, with the reading decisions below. Run it to rewrite the fixture (it bumps `version`). |
-| `scripts/fixtures/wsol26.json` (v20) | `program` 93 items over Dec 15–21 (8 tagged "To be announced"), `venues` 24 (Inco Park promoted to a program venue, Tree Pavilion, Dining Hall and Camper's Restroom added, Office renamed Registration, Outdoor Kitchen removed), `teachers` 17. |
+| `scripts/fixtures/wsol26.json` (v21) | `program` 93 items over Dec 15–21 (8 tagged "To be announced"), `venues` 31 (Inco Park promoted to a program venue, Tree Pavilion, Dining Hall and Camper's Restroom added, Office renamed Registration, Outdoor Kitchen removed; from the 2026-12-12 map the drop-off zone, the Dining Hall restroom, two accessible and two senior parking spots, and The L), `teachers` 17. |
 | `references/wsol26-teachers-production.json` | Snapshot of the 12 presenters production first carried (ids, names, name variants, bios, photos), so the fixture and the CSV reuse their ids. The other six come from the summer booklet data or the Teacher Needs tab (see the name table below). |
 | `scripts/fixtures/csv/wsol26-{program,venues,teachers}.csv` | What goes into **Event App → Import** (`npm run fixtures:csv -- wsol26`). |
 
@@ -174,6 +174,24 @@ app's web deployment, so they show in both places.
   Arcline Velocity*), Tej Dharam Singh (*The Art of Shoonya*).
 - The Gurdwara set-up checklist and everything personal in Teacher Needs (emails, phones,
   lesson plans, equipment).
+
+## What changed on 2026-12-12: Kiret Naam's map with parking
+
+Kiret Naam sent a new map in the same #wsol26 thread (`references/wsol26-map-kiret-naam-2026-12-12.png`,
+published as `references/winter-solstice-map-revised-v5.jpg`). It is the v4 drawing with additions in the
+same 1496×1051 frame, so every existing pin stays put (checked by drawing all pins over it). Fixture v20 → v21:
+
+- **New pins** (all landmarks): Drop-off Zone (beside the Kitchen), Dining Hall Restroom (between the Dining
+  Hall and the Bazaar), Accessible Parking · Inco Park and · Cabins 10–11, Senior Parking · Entrance and
+  · Cabins 12–13, and The L (two roofed spaces past the parking field that can stand in for Inco Park when it
+  is too sunny). The parking field itself is drawn at the top; the existing Parking Lot pin is on it.
+- **Bazaar, Registration and the Yogi Tea Café are one space** (Kiret Naam's answer): both descriptions say so;
+  the two pins stay, one on each label.
+- **No pin, by her answers:** Cabin 29 (housing), the red cabin once labelled Office (not used), the purple
+  circles (yurts, not in use; their Y is gone from the drawing).
+- **Production:** the image is attachment 105007 on www.3ho.org, set as event 3's `map_image`; the 31 venues
+  re-imported (Add or update, nothing retired; no id held by another event); content version 40. Backup:
+  `~/db-backups/ssa-before-wsol26-map-v5-20261212.sql` on the server.
 
 ## What changed on 2026-12-11: the new map, and the rows other events had taken
 
