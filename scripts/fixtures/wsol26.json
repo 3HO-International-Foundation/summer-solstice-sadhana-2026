@@ -1,7 +1,7 @@
 {
   "_comment": "Dummy WSOL26 bundle for local testing. Event metadata (name, dates, venue) and the White Tantric Yoga days (Dec 17-19) mirror the real registration system. The PROGRAM, VENUES and TEACHERS are the official Winter Solstice 2026 program as read from the programming team's master sheet, written by scripts/wsol26-official-program.mjs (reading decisions and open questions in docs/WSOL26-PROGRAM.md); items tagged 'To be announced' are the ones the sheet leaves open. Info pages and menus are interim. Venue map pins are measured on the real map artwork (references/winter-solstice-map-revised-v5.jpg, served by the mock as /photos/wsol26-map.jpg). Served by scripts/mock-backend.mjs and convertible to CSV with scripts/fixture-to-csv.mjs. See docs/CONTENT-MODEL.md.",
   "ok": true,
-  "version": 21,
+  "version": 22,
   "event": {
     "slug": "wsol26",
     "name": "Winter Solstice Sadhana Celebration 2026",
@@ -159,7 +159,7 @@
       "category": "Kriya and Meditation",
       "location": "INCO PARK",
       "facilitator": "Chris Maanas",
-      "description": "In these times, everyday is harder and harder to live following the heart in every situation, stress & busy lifestyle make our heart depleted & we are pushed to have our mind in control. We'll use the power of our inner sun activating and uplifting our heart, remembering the love we are."
+      "description": "In these times, everyday is harder and harder to live following the heart in every situation, stress & busy lifestyle make our heart depleted & we are pushed to have our mind in control. We'll use the power of our inner sun activating and uplifting our heart, remembering the love we are.\n\nIn bad weather, this session moves to the Tantric Shelter."
     },
     {
       "id": "2026-12-16-0945-understanding-the-science-and-research-on-yoga",
@@ -790,7 +790,7 @@
       "category": "Workshop",
       "location": "INCO PARK",
       "facilitator": "Satwant Singh",
-      "description": "This is an inspirational class where we discuss the various types of Sadhana (40, 90, 120, 1000 days, Amrit Vela Sadhana). The benefits and challenges of it, what it takes to develop a lifelong practice. The goal is to leave students inspired to commit to a daily practice."
+      "description": "This is an inspirational class where we discuss the various types of Sadhana (40, 90, 120, 1000 days, Amrit Vela Sadhana). The benefits and challenges of it, what it takes to develop a lifelong practice. The goal is to leave students inspired to commit to a daily practice.\n\nIn bad weather, this session moves to the Tantric Shelter."
     },
     {
       "id": "2026-12-20-1115-conscious-communication-within-silence",
@@ -814,7 +814,7 @@
       "category": "Kriya and Meditation",
       "location": "INCO PARK",
       "facilitator": "Dyal Gobinde",
-      "description": "Kundalini Yoga. Be on time and ready to work! Full class of Kundalini Yoga Kriyas to prime the endocrine glandular system in perfect alignment with the winter solstice to release and rebirth at the sacred junction of the year. Ending with an extended kriya to purify sushumna and experience shuniya."
+      "description": "Kundalini Yoga. Be on time and ready to work! Full class of Kundalini Yoga Kriyas to prime the endocrine glandular system in perfect alignment with the winter solstice to release and rebirth at the sacred junction of the year. Ending with an extended kriya to purify sushumna and experience shuniya.\n\nIn bad weather, this session moves to the Tantric Shelter."
     },
     {
       "id": "2026-12-20-1115-women-s-circle",
@@ -860,7 +860,7 @@
       "category": "Kriya and Meditation",
       "location": "INCO PARK",
       "facilitator": "Khushbir Singh",
-      "description": "Yoga practice to stretch and exercise the body, regenerate nerves, adjust your rhythms and fine tune your frequency. A complete practice of a fun, challenging kriya, taught at full times, relaxation, and breath meditation with mantra. Love more fully, expand the universality of your personality!"
+      "description": "Yoga practice to stretch and exercise the body, regenerate nerves, adjust your rhythms and fine tune your frequency. A complete practice of a fun, challenging kriya, taught at full times, relaxation, and breath meditation with mantra. Love more fully, expand the universality of your personality!\n\nIn bad weather, this session moves to the Tantric Shelter."
     },
     {
       "id": "2026-12-20-1545-workshop-with-sat-kirin-kaur",
@@ -1385,7 +1385,7 @@
     {
       "id": "inco-park",
       "name": "INCO PARK",
-      "description": "Open lawn for circles and outdoor classes.",
+      "description": "Open lawn for circles and outdoor classes. In bad weather, activities here move to the Tantric Shelter.",
       "mapPoint": {
         "x": 54.5,
         "y": 36

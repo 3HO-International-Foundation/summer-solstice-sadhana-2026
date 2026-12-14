@@ -36,7 +36,7 @@ The other tabs:
 | Artifact | Content |
 |---|---|
 | `scripts/wsol26-official-program.mjs` | The transcription: every session as code, with the reading decisions below. Run it to rewrite the fixture (it bumps `version`). |
-| `scripts/fixtures/wsol26.json` (v21) | `program` 93 items over Dec 15–21 (8 tagged "To be announced"), `venues` 31 (Inco Park promoted to a program venue, Tree Pavilion, Dining Hall and Camper's Restroom added, Office renamed Registration, Outdoor Kitchen removed; from the 2026-12-12 map the drop-off zone, the Dining Hall restroom, two accessible and two senior parking spots, and The L), `teachers` 17. |
+| `scripts/fixtures/wsol26.json` (v22) | `program` 93 items over Dec 15–21 (8 tagged "To be announced"), `venues` 31 (Inco Park promoted to a program venue, Tree Pavilion, Dining Hall and Camper's Restroom added, Office renamed Registration, Outdoor Kitchen removed; from the 2026-12-12 map the drop-off zone, the Dining Hall restroom, two accessible and two senior parking spots, and The L), `teachers` 17. |
 | `references/wsol26-teachers-production.json` | Snapshot of the 12 presenters production first carried (ids, names, name variants, bios, photos), so the fixture and the CSV reuse their ids. The other six come from the summer booklet data or the Teacher Needs tab (see the name table below). |
 | `scripts/fixtures/csv/wsol26-{program,venues,teachers}.csv` | What goes into **Event App → Import** (`npm run fixtures:csv -- wsol26`). |
 
@@ -174,6 +174,19 @@ app's web deployment, so they show in both places.
   Arcline Velocity*), Tej Dharam Singh (*The Art of Shoonya*).
 - The Gurdwara set-up checklist and everything personal in Teacher Needs (emails, phones,
   lesson plans, equipment).
+
+## What changed on 2026-12-14: Inco Park's bad-weather fallback
+
+The owner asked for a note that Inco Park's activities move to the **Tantric Shelter** in bad
+weather. Fixture v21 → v22:
+
+- **Venue:** Inco Park's description now ends "In bad weather, activities here move to the
+  Tantric Shelter." It shows on the Map (venue list and pin card).
+- **Sessions:** the app does not show a venue's description in the session detail, so the
+  script appends "In bad weather, this session moves to the Tantric Shelter." (after a blank
+  line) to every session whose `location` is Inco Park — today the four of Wednesday 9:45 and
+  Sunday 9:45, 11:15 and 15:45. A session moved to Inco Park later gets it automatically.
+- The L (roofed, past the parking field) stays described as the stand-in when it is too sunny.
 
 ## What changed on 2026-12-12: Kiret Naam's map with parking
 

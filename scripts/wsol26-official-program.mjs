@@ -269,6 +269,15 @@ for (const item of items) {
 }
 if (new Set(items.map((i) => i.id)).size !== items.length) throw new Error("duplicate ids");
 
+/* ------------------------------------------------------------- Inco Park: bad-weather fallback */
+// Inco Park is an open lawn: in bad weather its sessions move to the Tantric Shelter (owner,
+// 2026-12-14). The venue carries the note on the map; every Inco Park session repeats it so it
+// shows in the session detail too (the app does not show a venue's note there).
+const INCO_WEATHER = "In bad weather, this session moves to the Tantric Shelter.";
+for (const item of items) {
+  if (item.location === INCO) item.description = item.description ? `${item.description}\n\n${INCO_WEATHER}` : INCO_WEATHER;
+}
+
 /* ------------------------------------------------------------- fixture */
 const fixture = JSON.parse(readFileSync(FIXTURE, "utf8"));
 
@@ -277,7 +286,7 @@ const fixture = JSON.parse(readFileSync(FIXTURE, "utf8"));
 const inco = fixture.venues.find((v) => v.id === "inco-park");
 if (!inco) throw new Error("fixture has no inco-park venue");
 inco.kind = "venue";
-inco.description = "Open lawn for circles and outdoor classes.";
+inco.description = "Open lawn for circles and outdoor classes. In bad weather, activities here move to the Tantric Shelter.";
 if (!fixture.venues.some((v) => v.id === "tree-pavilion")) {
   fixture.venues.push({ id: "tree-pavilion", name: TREE, description: "Open-air pavilion under the trees for workshops. Location on the map to be confirmed.", kind: "venue" });
 }
