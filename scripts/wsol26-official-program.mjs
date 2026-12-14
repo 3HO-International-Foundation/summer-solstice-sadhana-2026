@@ -107,6 +107,7 @@ const GONG = "Gong meditation and deep relaxation at the Churuata. Bring a blank
 const GONG_TBA = `${GONG} To be confirmed for this evening.`;
 const IKYTA = "International Kundalini Yoga Teachers Association (IKYTA) session, under the tree at the Tree Pavilion.";
 const TANTRIC_INTEGRATION = "Integrate the three days of White Tantric Yoga®.";
+const GRILL = "The chef grills vegetables at the Tree Pavilion.";
 const CLOSING = "All camp together to close the Solstice, leading into Nagar Kirtan.";
 const NAGAR = "Kirtan procession through camp from the Closing Circle to the Gurdwara, where Rensabai begins at 8:00 PM.";
 const RENSABAI = "Rensabai Kirtan: musicians take turns singing Gurbani through the night, with Karina Skye, Livtar Singh, Japa Kaur and Sat Kiran.";
@@ -187,16 +188,17 @@ gurdwaraFullDay(d, GURD_AKHAND, "06:00");
 meal(d, "07:15", "08:15", "Breakfast");
 meditationKY(d);
 kids(d);
-// Chris Maanas at Inco Park (sheet, marked red 2026-12-09, after the on-site check; he was at
-// the Tree Pavilion since the owner's swap of 2026-11-23). Sat Bir Singh stays at the Churuata.
-cls(d, "09:45", "11:00", "Raising the Heart with our Inner Sun Power", "Kriya and Meditation", INCO, CHRIS, { description: D_CHRIS });
+// Chris Maanas in the Tantric Shelter (sheet, 2026-12-14; Inco Park since the red cells of
+// 2026-12-09, the Tree Pavilion before). Sat Bir Singh stays at the Churuata.
+cls(d, "09:45", "11:00", "Raising the Heart with our Inner Sun Power", "Kriya and Meditation", TANTRIC, CHRIS, { description: D_CHRIS });
 cls(d, "09:45", "11:00", "Understanding the Science and Research on Yoga", "Lecture", CHURUATA, SAT_BIR, { description: D_SAT_BIR });
-cls(d, "11:15", "12:30", "Mera Man Loche: The Soul's Longing for the Guru", "Mantras", CHURUATA, SAT_NAM, { description: D_SAT_NAM, language: "English / Spanish" }); // the slot the sheet first called "SDI"
+cls(d, "11:15", "12:30", "Mera Man Loche: The Soul's Longing for the Guru", "Mantras", TANTRIC, SAT_NAM, { description: D_SAT_NAM, language: "English / Spanish" }); // the slot the sheet first called "SDI"; Tantric Shelter (sheet, 2026-12-14; was Churuata)
 cls(d, "11:15", "12:30", "IKYTA Time: Under the Tree", "Workshop", TREE, RAI, { id: `${d}-1115-ikyta-day`, description: IKYTA }); // was "IKYTA Day" (sheet, red 2026-12-09)
 meal(d, "12:30", "13:45", "Lunch", LUNCH);
 add(d, "12:30", "13:45", "WTY Monitors Meeting", { category: "White Tantric Yoga", location: DINING_HALL, description: MONITORS }); // "@ Dining Hall" (sheet; owner, 2026-11-23)
 cls(d, "13:45", "17:00", "Sat Nam Rasayan", "Meditation", TANTRIC, SIRI_SIMRAN, { description: SNR });
-add(d, "15:45", "17:00", "Ministers Gathering", { category: "Community", location: CHURUATA }); // owner, 2026-11-23 ("3:45-54" read as 3:45–5:00)
+// Ministers Gathering (Churuata, 3:45) is "internal, not published" in the sheet and the owner
+// confirmed it comes out (2026-12-14); it was published from 2026-11-23.
 rehras(d);
 meal(d, "17:30", "18:30", "Dinner");
 add(d, "17:30", "18:30", "WTY First Timers Meeting", { category: "White Tantric Yoga", location: DINING_HALL, description: FIRST_TIMERS }); // Dining Hall (owner, 2026-11-23)
@@ -231,21 +233,27 @@ gurdwaraFullDay(d);
 meal(d, "07:15", "08:15", "Breakfast");
 meditationKY(d);
 kids(d);
-cls(d, "09:45", "11:00", "Divine Mother: The Love That Holds Everything", "Kriya and Meditation", CHURUATA, DEVI, { description: D_DEVI });
+cls(d, "09:45", "11:00", "Divine Mother: The Love That Holds Everything", "Kriya and Meditation", TANTRIC, DEVI, { description: D_DEVI }); // Tantric Shelter (sheet, 2026-12-14; was Churuata)
 // On-site changes (sheet, marked red 2026-12-09): the Tree Pavilion now holds the circles and
 // Inco Park the classes, and two circles carry their full titles. Ids stay.
 cls(d, "09:45", "11:00", "Morning Sadhana: Developing a Daily Practice", "Workshop", INCO, SATWANT, { description: D_SATWANT });
 cls(d, "09:45", "11:00", "Men's Sacred Healing Circle", "Community", TREE, CHIEF, { id: `${d}-0945-men-s-circle` });
-cls(d, "11:15", "12:30", "Conscious Communication within Silence", "Meditation", CHURUATA, JOT_SIMRIT, { description: D_JOT });
-cls(d, "11:15", "12:30", "Winter Solstice Glandular Summit", "Kriya and Meditation", INCO, DYAL, { description: D_DYAL });
+// Sheet, 2026-12-14: Jot Simrit to Inco Park (was Churuata), Dyal Gobinde to the Tantric Shelter
+// (was Inco Park).
+cls(d, "11:15", "12:30", "Conscious Communication within Silence", "Meditation", INCO, JOT_SIMRIT, { description: D_JOT });
+cls(d, "11:15", "12:30", "Winter Solstice Glandular Summit", "Kriya and Meditation", TANTRIC, DYAL, { description: D_DYAL });
 cls(d, "11:15", "12:30", "Women's Circle: The Grace Within", "Community", TREE, KIRET, { id: `${d}-1115-women-s-circle` });
 meal(d, "12:30", "13:45", "Lunch", LUNCH);
 cls(d, "13:45", "15:30", "Rewiring Stress into Strength", "Kriya and Meditation", TANTRIC, HARIDASS, { description: D_HARIDASS }); // Tantric Shelter, as the cell text says (owner, 2026-11-24; was Churuata since 2026-10-29)
 cls(d, "15:45", "17:00", "Rejuvenate: Emotional Balance & Alertness", "Kriya and Meditation", INCO, KHUSHBIR, { description: D_KHUSHBIR });
-// Sat Kirin Kaur's slot (where "The Preserver: Karuna" was until 2026-11-19) now has its title
-// and moves to the Churuata (sheet, red 2026-12-09). No class description was sent.
-cls(d, "15:45", "17:00", "Stories of Inspiration: Maintaining Your Solstice Light", "Workshop", CHURUATA, SAT_KIRIN, { id: `${d}-1545-workshop-with-sat-kirin-kaur` });
-cls(d, "15:45", "17:00", "Tantric Integration Circle", "Kriya and Meditation", TREE, SHAKTA, { description: TANTRIC_INTEGRATION });
+// Sat Kirin Kaur's slot (where "The Preserver: Karuna" was until 2026-11-19) has had its title
+// since the red cells of 2026-12-09; the sheet of 2026-12-14 puts it in the Tantric Shelter (was
+// the Churuata). No class description was sent.
+cls(d, "15:45", "17:00", "Stories of Inspiration: Maintaining Your Solstice Light", "Workshop", TANTRIC, SAT_KIRIN, { id: `${d}-1545-workshop-with-sat-kirin-kaur` });
+cls(d, "15:45", "17:00", "Tantric Integration Circle", "Kriya and Meditation", CHURUATA, SHAKTA, { description: TANTRIC_INTEGRATION }); // Churuata (sheet, 2026-12-14; was Tree Pavilion)
+// "Hari Narayan Grills" in the Tree Pavilion column (sheet, 2026-12-14): the chef grilling
+// vegetables there (owner, 2026-12-14).
+add(d, "15:45", "17:00", "Hari Narayan Grills", { category: "Community", location: TREE, description: GRILL }); // "Community", not "Meal": meals render as a plain row with no detail
 rehras(d);
 meal(d, "17:30", "18:30", "Dinner");
 add(d, "18:30", "19:30", "Closing Circle", { category: "Community", location: TANTRIC, description: CLOSING });
@@ -270,10 +278,11 @@ for (const item of items) {
 if (new Set(items.map((i) => i.id)).size !== items.length) throw new Error("duplicate ids");
 
 /* ------------------------------------------------------------- Inco Park: bad-weather fallback */
-// Inco Park is an open lawn: in bad weather its sessions move to the Tantric Shelter (owner,
-// 2026-12-14). The venue carries the note on the map; every Inco Park session repeats it so it
-// shows in the session detail too (the app does not show a venue's note there).
-const INCO_WEATHER = "In bad weather, this session moves to the Tantric Shelter.";
+// Inco Park is an open lawn: in bad weather its sessions move to The L, the roofed spaces past the
+// parking field (owner, 2026-12-14; the Tantric Shelter earlier that day). The venue carries the
+// note on the map; every Inco Park session repeats it so it shows in the session detail too (the
+// app does not show a venue's note there).
+const INCO_WEATHER = "In bad weather, this session moves to The L.";
 for (const item of items) {
   if (item.location === INCO) item.description = item.description ? `${item.description}\n\n${INCO_WEATHER}` : INCO_WEATHER;
 }
@@ -286,7 +295,7 @@ const fixture = JSON.parse(readFileSync(FIXTURE, "utf8"));
 const inco = fixture.venues.find((v) => v.id === "inco-park");
 if (!inco) throw new Error("fixture has no inco-park venue");
 inco.kind = "venue";
-inco.description = "Open lawn for circles and outdoor classes. In bad weather, activities here move to the Tantric Shelter.";
+inco.description = "Open lawn for circles and outdoor classes. In bad weather, activities here move to The L.";
 if (!fixture.venues.some((v) => v.id === "tree-pavilion")) {
   fixture.venues.push({ id: "tree-pavilion", name: TREE, description: "Open-air pavilion under the trees for workshops. Location on the map to be confirmed.", kind: "venue" });
 }
@@ -354,7 +363,7 @@ const MAP_V5 = [
   { id: "accessible-parking-cabins", name: "ACCESSIBLE PARKING · CABINS 10–11", description: "Reserved for people with disabilities or reduced mobility, across from cabins 10–11.", mapPoint: { x: 66.2, y: 46.2 }, color: "#e8893c", number: 28, kind: "landmark" },
   { id: "senior-parking-entrance", name: "SENIOR PARKING · ENTRANCE", description: "For older adults who can walk but need a shorter distance, near the camp entrance.", mapPoint: { x: 32.5, y: 27.4 }, color: "#1f5fa8", number: 29, kind: "landmark" },
   { id: "senior-parking-cabins", name: "SENIOR PARKING · CABINS 12–13", description: "For older adults who can walk but need a shorter distance, beside cabins 12–13.", mapPoint: { x: 72.4, y: 52.2 }, color: "#1f5fa8", number: 30, kind: "landmark" },
-  { id: "the-l", name: "THE L", description: "Two roofed spaces in an L shape past the parking field; they can stand in for Inco Park when it is too sunny.", mapPoint: { x: 74.2, y: 13.3 }, color: "#2f8fe0", number: 31, kind: "landmark" },
+  { id: "the-l", name: "THE L", description: "Two roofed spaces in an L shape past the parking field. Inco Park's activities move here in bad weather.", mapPoint: { x: 74.2, y: 13.3 }, color: "#2f8fe0", number: 31, kind: "landmark" },
 ];
 const mapV5Ids = new Set(MAP_V5.map((v) => v.id));
 fixture.venues = fixture.venues.filter((v) => !mapV5Ids.has(v.id)).concat(MAP_V5);

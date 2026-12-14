@@ -1,7 +1,7 @@
 {
   "_comment": "Dummy WSOL26 bundle for local testing. Event metadata (name, dates, venue) and the White Tantric Yoga days (Dec 17-19) mirror the real registration system. The PROGRAM, VENUES and TEACHERS are the official Winter Solstice 2026 program as read from the programming team's master sheet, written by scripts/wsol26-official-program.mjs (reading decisions and open questions in docs/WSOL26-PROGRAM.md); items tagged 'To be announced' are the ones the sheet leaves open. Info pages and menus are interim. Venue map pins are measured on the real map artwork (references/winter-solstice-map-revised-v5.jpg, served by the mock as /photos/wsol26-map.jpg). Served by scripts/mock-backend.mjs and convertible to CSV with scripts/fixture-to-csv.mjs. See docs/CONTENT-MODEL.md.",
   "ok": true,
-  "version": 22,
+  "version": 23,
   "event": {
     "slug": "wsol26",
     "name": "Winter Solstice Sadhana Celebration 2026",
@@ -157,9 +157,9 @@
       "endTime": "11:00",
       "title": "Raising the Heart with our Inner Sun Power",
       "category": "Kriya and Meditation",
-      "location": "INCO PARK",
+      "location": "TANTRIC SHELTER",
       "facilitator": "Chris Maanas",
-      "description": "In these times, everyday is harder and harder to live following the heart in every situation, stress & busy lifestyle make our heart depleted & we are pushed to have our mind in control. We'll use the power of our inner sun activating and uplifting our heart, remembering the love we are.\n\nIn bad weather, this session moves to the Tantric Shelter."
+      "description": "In these times, everyday is harder and harder to live following the heart in every situation, stress & busy lifestyle make our heart depleted & we are pushed to have our mind in control. We'll use the power of our inner sun activating and uplifting our heart, remembering the love we are."
     },
     {
       "id": "2026-12-16-0945-understanding-the-science-and-research-on-yoga",
@@ -193,7 +193,7 @@
       "endTime": "12:30",
       "title": "Mera Man Loche: The Soul's Longing for the Guru",
       "category": "Mantras",
-      "location": "CHURUATA",
+      "location": "TANTRIC SHELTER",
       "facilitator": "Sat Nam Kaur",
       "language": "English / Spanish",
       "description": "We will explore the sacred Shabad of Guru Arjan Dev Ji, expressing the soul's deep longing for union with the Guru. Through reflection and chanting, we will connect with the essence of devotion, surrender, and the transformative power of Gurbani."
@@ -231,16 +231,6 @@
       "location": "TANTRIC SHELTER",
       "facilitator": "Siri Simran Kaur",
       "description": "In this experience, explore Sat Nam Rasayan® through meditation, breath, and partnered healing. Develop subtle awareness, presence, and intuition while supporting your own healing and others. Experience deep relaxation, nervous system regulation, and greater clarity, peace, and inner spaciousness. All camp together, with a short break at 3:30 PM."
-    },
-    {
-      "id": "2026-12-16-1545-ministers-gathering",
-      "date": "2026-12-16",
-      "day": "Wednesday",
-      "startTime": "15:45",
-      "endTime": "17:00",
-      "title": "Ministers Gathering",
-      "category": "Community",
-      "location": "CHURUATA"
     },
     {
       "id": "2026-12-16-1700-rehras",
@@ -765,7 +755,7 @@
       "endTime": "11:00",
       "title": "Divine Mother: The Love That Holds Everything",
       "category": "Kriya and Meditation",
-      "location": "CHURUATA",
+      "location": "TANTRIC SHELTER",
       "facilitator": "Devi Rajpriti Kaur",
       "description": "A heart-centered Kundalini Yoga journey into Divine Mother love: the primal power that nourishes, protects, creates and holds life. The class is moderately active, moving from kriya into deep meditation, mantra and stillness to experience love as strength, presence and grace."
     },
@@ -790,7 +780,7 @@
       "category": "Workshop",
       "location": "INCO PARK",
       "facilitator": "Satwant Singh",
-      "description": "This is an inspirational class where we discuss the various types of Sadhana (40, 90, 120, 1000 days, Amrit Vela Sadhana). The benefits and challenges of it, what it takes to develop a lifelong practice. The goal is to leave students inspired to commit to a daily practice.\n\nIn bad weather, this session moves to the Tantric Shelter."
+      "description": "This is an inspirational class where we discuss the various types of Sadhana (40, 90, 120, 1000 days, Amrit Vela Sadhana). The benefits and challenges of it, what it takes to develop a lifelong practice. The goal is to leave students inspired to commit to a daily practice.\n\nIn bad weather, this session moves to The L."
     },
     {
       "id": "2026-12-20-1115-conscious-communication-within-silence",
@@ -800,9 +790,9 @@
       "endTime": "12:30",
       "title": "Conscious Communication within Silence",
       "category": "Meditation",
-      "location": "CHURUATA",
+      "location": "INCO PARK",
       "facilitator": "Jot Simrit",
-      "description": "Step into a transformative Kundalini practice designed to deepen your inner dialogue. Through rhythmic breathwork, targeted kriyas, and silent meditation, tune out external noise, awaken vital energy, and connect to the subtle guidance of your authentic self. Silence becomes your highest wisdom."
+      "description": "Step into a transformative Kundalini practice designed to deepen your inner dialogue. Through rhythmic breathwork, targeted kriyas, and silent meditation, tune out external noise, awaken vital energy, and connect to the subtle guidance of your authentic self. Silence becomes your highest wisdom.\n\nIn bad weather, this session moves to The L."
     },
     {
       "id": "2026-12-20-1115-winter-solstice-glandular-summit",
@@ -812,9 +802,9 @@
       "endTime": "12:30",
       "title": "Winter Solstice Glandular Summit",
       "category": "Kriya and Meditation",
-      "location": "INCO PARK",
+      "location": "TANTRIC SHELTER",
       "facilitator": "Dyal Gobinde",
-      "description": "Kundalini Yoga. Be on time and ready to work! Full class of Kundalini Yoga Kriyas to prime the endocrine glandular system in perfect alignment with the winter solstice to release and rebirth at the sacred junction of the year. Ending with an extended kriya to purify sushumna and experience shuniya.\n\nIn bad weather, this session moves to the Tantric Shelter."
+      "description": "Kundalini Yoga. Be on time and ready to work! Full class of Kundalini Yoga Kriyas to prime the endocrine glandular system in perfect alignment with the winter solstice to release and rebirth at the sacred junction of the year. Ending with an extended kriya to purify sushumna and experience shuniya."
     },
     {
       "id": "2026-12-20-1115-women-s-circle",
@@ -851,6 +841,17 @@
       "description": "Directing Energy with Clarity. Stress is not the enemy; it is energy looking for direction. In this class, we transform the scattered patterns of overwhelm into a focused current of strength, clarity, and inner stability. Do this with somatic intelligence, movement, mantra, breath, and intention. All camp together, no parallel classes."
     },
     {
+      "id": "2026-12-20-1545-hari-narayan-grills",
+      "date": "2026-12-20",
+      "day": "Sunday",
+      "startTime": "15:45",
+      "endTime": "17:00",
+      "title": "Hari Narayan Grills",
+      "category": "Community",
+      "location": "TREE PAVILION",
+      "description": "The chef grills vegetables at the Tree Pavilion."
+    },
+    {
       "id": "2026-12-20-1545-rejuvenate-emotional-balance-alertness",
       "date": "2026-12-20",
       "day": "Sunday",
@@ -860,7 +861,7 @@
       "category": "Kriya and Meditation",
       "location": "INCO PARK",
       "facilitator": "Khushbir Singh",
-      "description": "Yoga practice to stretch and exercise the body, regenerate nerves, adjust your rhythms and fine tune your frequency. A complete practice of a fun, challenging kriya, taught at full times, relaxation, and breath meditation with mantra. Love more fully, expand the universality of your personality!\n\nIn bad weather, this session moves to the Tantric Shelter."
+      "description": "Yoga practice to stretch and exercise the body, regenerate nerves, adjust your rhythms and fine tune your frequency. A complete practice of a fun, challenging kriya, taught at full times, relaxation, and breath meditation with mantra. Love more fully, expand the universality of your personality!\n\nIn bad weather, this session moves to The L."
     },
     {
       "id": "2026-12-20-1545-workshop-with-sat-kirin-kaur",
@@ -870,7 +871,7 @@
       "endTime": "17:00",
       "title": "Stories of Inspiration: Maintaining Your Solstice Light",
       "category": "Workshop",
-      "location": "CHURUATA",
+      "location": "TANTRIC SHELTER",
       "facilitator": "Sat Kirin Kaur"
     },
     {
@@ -881,7 +882,7 @@
       "endTime": "17:00",
       "title": "Tantric Integration Circle",
       "category": "Kriya and Meditation",
-      "location": "TREE PAVILION",
+      "location": "CHURUATA",
       "facilitator": "Shakta Kaur",
       "description": "Integrate the three days of White Tantric Yoga®."
     },
@@ -1385,7 +1386,7 @@
     {
       "id": "inco-park",
       "name": "INCO PARK",
-      "description": "Open lawn for circles and outdoor classes. In bad weather, activities here move to the Tantric Shelter.",
+      "description": "Open lawn for circles and outdoor classes. In bad weather, activities here move to The L.",
       "mapPoint": {
         "x": 54.5,
         "y": 36
@@ -1549,7 +1550,7 @@
     {
       "id": "the-l",
       "name": "THE L",
-      "description": "Two roofed spaces in an L shape past the parking field; they can stand in for Inco Park when it is too sunny.",
+      "description": "Two roofed spaces in an L shape past the parking field. Inco Park's activities move here in bad weather.",
       "mapPoint": {
         "x": 74.2,
         "y": 13.3

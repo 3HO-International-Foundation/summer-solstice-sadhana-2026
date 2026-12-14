@@ -36,7 +36,7 @@ The other tabs:
 | Artifact | Content |
 |---|---|
 | `scripts/wsol26-official-program.mjs` | The transcription: every session as code, with the reading decisions below. Run it to rewrite the fixture (it bumps `version`). |
-| `scripts/fixtures/wsol26.json` (v22) | `program` 93 items over Dec 15–21 (8 tagged "To be announced"), `venues` 31 (Inco Park promoted to a program venue, Tree Pavilion, Dining Hall and Camper's Restroom added, Office renamed Registration, Outdoor Kitchen removed; from the 2026-12-12 map the drop-off zone, the Dining Hall restroom, two accessible and two senior parking spots, and The L), `teachers` 17. |
+| `scripts/fixtures/wsol26.json` (v23) | `program` 93 items over Dec 15–21 (8 tagged "To be announced"), `venues` 31 (Inco Park promoted to a program venue, Tree Pavilion, Dining Hall and Camper's Restroom added, Office renamed Registration, Outdoor Kitchen removed; from the 2026-12-12 map the drop-off zone, the Dining Hall restroom, two accessible and two senior parking spots, and The L), `teachers` 17. |
 | `references/wsol26-teachers-production.json` | Snapshot of the 12 presenters production first carried (ids, names, name variants, bios, photos), so the fixture and the CSV reuse their ids. The other six come from the summer booklet data or the Teacher Needs tab (see the name table below). |
 | `scripts/fixtures/csv/wsol26-{program,venues,teachers}.csv` | What goes into **Event App → Import** (`npm run fixtures:csv -- wsol26`). |
 
@@ -174,6 +174,28 @@ app's web deployment, so they show in both places.
   Arcline Velocity*), Tej Dharam Singh (*The Art of Shoonya*).
 - The Gurdwara set-up checklist and everything personal in Teacher Needs (emails, phones,
   lesson plans, equipment).
+
+## What changed on 2026-12-14 (later): the sheet's Wednesday and Sunday venues, and The L
+
+The team changed the class days' venues in the General Program and told the owner, who
+confirmed the reading (the red fill is not a guide this time: the 2026-12-09 cells keep it and
+some of today's moves have none). Read column by column, fixture v22 → v23, still 93 items:
+
+- **Wednesday:** *Raising the Heart* (Chris Maanas) Inco Park → **Tantric Shelter**; *Mera Man
+  Loche* (Sat Nam Kaur) Churuata → **Tantric Shelter**. **Ministers Gathering** is "internal,
+  not published" in the sheet and comes out (owner); the Replace import retires it.
+- **Sunday:** *Divine Mother* (Devi Rajpriti Kaur) Churuata → **Tantric Shelter**; *Glandular
+  Summit* (Dyal Gobinde) Inco Park → **Tantric Shelter**; *Conscious Communication within
+  Silence* (Jot Simrit) Churuata → **Inco Park**; *Stories of Inspiration* (Sat Kirin Kaur)
+  Churuata → **Tantric Shelter**; *Tantric Integration Circle* (Shakta Kaur) Tree Pavilion →
+  **Churuata**. New: **Hari Narayan Grills**, 3:45–5:00 at the Tree Pavilion — the chef grilling
+  vegetables there (owner). Category *Community*, not *Meal*: meal items render as a plain row
+  without a detail page.
+- **Bad weather:** Inco Park's activities now move to **The L**, not the Tantric Shelter (owner).
+  Inco Park's description and the note on its sessions say so — now three, all Sunday: Morning
+  Sadhana, Conscious Communication, Rejuvenate. The L's description, which said it stands in
+  when it is too sunny, now says Inco Park's activities move there in bad weather.
+- Ids unchanged (no session changed time or title), so favorites and reminders survive.
 
 ## What changed on 2026-12-14: Inco Park's bad-weather fallback
 

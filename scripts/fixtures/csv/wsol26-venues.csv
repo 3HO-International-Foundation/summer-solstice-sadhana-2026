@@ -15,7 +15,7 @@ office,REGISTRATION,"Registration and check-in, in the same space as the Bazaar 
 camp-entrance,CAMP ENTRANCE,,29.4,10.5,#7a7a7a,15,,landmark
 parking-lot,PARKING LOT,,56.1,9.5,#4c9a3c,16,,landmark
 tent-camping,TENT CAMPING,,85.6,29.7,#5aa84a,17,,landmark
-inco-park,INCO PARK,"Open lawn for circles and outdoor classes. In bad weather, activities here move to the Tantric Shelter.",54.5,36,#4c9a3c,18,,venue
+inco-park,INCO PARK,"Open lawn for circles and outdoor classes. In bad weather, activities here move to The L.",54.5,36,#4c9a3c,18,,venue
 cabins-1-7,CABINS 1–7 & 30,,68.9,27.6,#4a8f3f,19,,landmark
 cabins-8-13,CABINS 8–13,,72.9,47.6,#4a8f3f,20,,landmark
 cabins-14-20,CABINS 14–20,,52.5,46.9,#4a8f3f,21,,landmark
@@ -29,4 +29,4 @@ accessible-parking-inco,ACCESSIBLE PARKING · INCO PARK,"Reserved for people wit
 accessible-parking-cabins,ACCESSIBLE PARKING · CABINS 10–11,"Reserved for people with disabilities or reduced mobility, across from cabins 10–11.",66.2,46.2,#e8893c,28,,landmark
 senior-parking-entrance,SENIOR PARKING · ENTRANCE,"For older adults who can walk but need a shorter distance, near the camp entrance.",32.5,27.4,#1f5fa8,29,,landmark
 senior-parking-cabins,SENIOR PARKING · CABINS 12–13,"For older adults who can walk but need a shorter distance, beside cabins 12–13.",72.4,52.2,#1f5fa8,30,,landmark
-the-l,THE L,Two roofed spaces in an L shape past the parking field; they can stand in for Inco Park when it is too sunny.,74.2,13.3,#2f8fe0,31,,landmark
+the-l,THE L,Two roofed spaces in an L shape past the parking field. Inco Park's activities move here in bad weather.,74.2,13.3,#2f8fe0,31,,landmark
