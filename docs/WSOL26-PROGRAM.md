@@ -187,6 +187,11 @@ weather. Fixture v21 → v22:
   line) to every session whose `location` is Inco Park — today the four of Wednesday 9:45 and
   Sunday 9:45, 11:15 and 15:45. A session moved to Inco Park later gets it automatically.
 - The L (roofed, past the parking field) stays described as the stand-in when it is too sunny.
+- **Production (2026-12-14):** `wp ssa seed` over SSH with only the four sessions and the Inco Park
+  venue (upsert, nothing retired); content version 41. Backup:
+  `~/db-backups/ssa-before-wsol26-inco-weather-20261214.sql` on the server. The program page's cache
+  was purged; on the website the note reads as the last sentence of each description (the page
+  does not keep the blank line).
 
 ## What changed on 2026-12-12: Kiret Naam's map with parking
 
