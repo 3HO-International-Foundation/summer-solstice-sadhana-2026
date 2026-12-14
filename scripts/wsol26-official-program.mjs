@@ -107,7 +107,7 @@ const GONG = "Gong meditation and deep relaxation at the Churuata. Bring a blank
 const GONG_TBA = `${GONG} To be confirmed for this evening.`;
 const IKYTA = "International Kundalini Yoga Teachers Association (IKYTA) session, under the tree at the Tree Pavilion.";
 const TANTRIC_INTEGRATION = "Integrate the three days of White Tantric Yoga®.";
-const GRILL = "The chef grills vegetables at the Tree Pavilion.";
+const GRILL = "Chef Hari Narayan grills vegetables at the Tree Pavilion.";
 const CLOSING = "All camp together to close the Solstice, leading into Nagar Kirtan.";
 const NAGAR = "Kirtan procession through camp from the Closing Circle to the Gurdwara, where Rensabai begins at 8:00 PM.";
 const RENSABAI = "Rensabai Kirtan: musicians take turns singing Gurbani through the night, with Karina Skye, Livtar Singh, Japa Kaur and Sat Kiran.";
@@ -251,9 +251,10 @@ cls(d, "15:45", "17:00", "Rejuvenate: Emotional Balance & Alertness", "Kriya and
 // the Churuata). No class description was sent.
 cls(d, "15:45", "17:00", "Stories of Inspiration: Maintaining Your Solstice Light", "Workshop", TANTRIC, SAT_KIRIN, { id: `${d}-1545-workshop-with-sat-kirin-kaur` });
 cls(d, "15:45", "17:00", "Tantric Integration Circle", "Kriya and Meditation", CHURUATA, SHAKTA, { description: TANTRIC_INTEGRATION }); // Churuata (sheet, 2026-12-14; was Tree Pavilion)
-// "Hari Narayan Grills" in the Tree Pavilion column (sheet, 2026-12-14): the chef grilling
-// vegetables there (owner, 2026-12-14).
-add(d, "15:45", "17:00", "Hari Narayan Grills", { category: "Community", location: TREE, description: GRILL }); // "Community", not "Meal": meals render as a plain row with no detail
+// "Hari Narayan Grills" in the Tree Pavilion column (sheet, 2026-12-14): Chef Hari Narayan
+// grilling vegetables there (owner, 2026-12-14). Retitled to name the chef the same day; the id
+// keeps the sheet's wording.
+add(d, "15:45", "17:00", "Grilled Vegetables with Chef Hari Narayan", { id: `${d}-1545-hari-narayan-grills`, category: "Community", location: TREE, description: GRILL }); // "Community", not "Meal": meals render as a plain row with no detail
 rehras(d);
 meal(d, "17:30", "18:30", "Dinner");
 add(d, "18:30", "19:30", "Closing Circle", { category: "Community", location: TANTRIC, description: CLOSING });

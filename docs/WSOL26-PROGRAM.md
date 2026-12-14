@@ -188,8 +188,9 @@ some of today's moves have none). Read column by column, fixture v22 → v23, st
   Summit* (Dyal Gobinde) Inco Park → **Tantric Shelter**; *Conscious Communication within
   Silence* (Jot Simrit) Churuata → **Inco Park**; *Stories of Inspiration* (Sat Kirin Kaur)
   Churuata → **Tantric Shelter**; *Tantric Integration Circle* (Shakta Kaur) Tree Pavilion →
-  **Churuata**. New: **Hari Narayan Grills**, 3:45–5:00 at the Tree Pavilion — the chef grilling
-  vegetables there (owner). Category *Community*, not *Meal*: meal items render as a plain row
+  **Churuata**. New: **Grilled Vegetables with Chef Hari Narayan**, 3:45–5:00 at the Tree Pavilion (the sheet's
+  "Hari Narayan Grills"; the owner named the chef, fixture v24, content version 43; id
+  `2026-12-20-1545-hari-narayan-grills` kept). Category *Community*, not *Meal*: meal items render as a plain row
   without a detail page.
 - **Bad weather:** Inco Park's activities now move to **The L**, not the Tantric Shelter (owner).
   Inco Park's description and the note on its sessions say so — now three, all Sunday: Morning
