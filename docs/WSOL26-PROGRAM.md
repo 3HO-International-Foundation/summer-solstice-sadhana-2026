@@ -196,6 +196,10 @@ some of today's moves have none). Read column by column, fixture v22 → v23, st
   Sadhana, Conscious Communication, Rejuvenate. The L's description, which said it stands in
   when it is too sunny, now says Inco Park's activities move there in bad weather.
 - Ids unchanged (no session changed time or title), so favorites and reminders survive.
+- **Production (2026-12-14):** `wp ssa seed --replace` over SSH with the full program (93) and venues
+  (31): Ministers Gathering retired, no venue retired; content version 42. The public bundle matches
+  the fixture field by field. Backup: `~/db-backups/ssa-before-wsol26-v23-20261214.sql`. The program
+  page's cache was purged.
 
 ## What changed on 2026-12-14: Inco Park's bad-weather fallback
 
