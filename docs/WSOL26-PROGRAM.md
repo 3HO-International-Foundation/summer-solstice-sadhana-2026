@@ -175,6 +175,25 @@ app's web deployment, so they show in both places.
 - The Gurdwara set-up checklist and everything personal in Teacher Needs (emails, phones,
   lesson plans, equipment).
 
+## What changed on 2026-12-14 (evening): the map v6
+
+A new map came in (`references/wsol26-map-2026-12-14.png`, published as
+`references/winter-solstice-map-revised-v6.jpg`). It is the v5 drawing edited in the same
+1496×1051 frame; a pixel diff against v5 shows every change, and all 33 pins were checked by
+drawing them over it. Fixture v24 → v25:
+
+- **New pins** (landmarks): **ADMIN** (32), the red building at the top that v4/v5 left
+  unlabelled and that had no pin; **PUBLIC RESTROOM & SHOWERS** (33) on cabin 8, beside the
+  Gurdwara (cabin 8 is drawn grey with an arrow from the label; the tree there is gone).
+- **Renamed:** the cabins pin beside the Gurdwara is **CABINS 9–13** (id `cabins-8-13` kept).
+- **Moved:** **The L** 74.2/13.3 → 70.0/13.5 (the pitches, the no-cars sign and The L shifted
+  left); **Drop-off Zone** 44.2 → 42.2 in y (its sign is now a walking figure, a little higher);
+  **Senior Parking · Entrance** 32.5 → 33.5 in x.
+- **No pin change:** Inco Park is drawn as sand instead of lawn, arrows mark the parking field's
+  way in and out, the First Aid label is redrawn, Cabin 29 lost its number (housing, no pin).
+- **Production:** pending — upload the JPG, set it as event 3's `map_image`, and upsert the 33
+  venues with `wp ssa seed` (no `--replace`; nothing is retired).
+
 ## What changed on 2026-12-14 (later): the sheet's Wednesday and Sunday venues, and The L
 
 The team changed the class days' venues in the General Program and told the owner, who

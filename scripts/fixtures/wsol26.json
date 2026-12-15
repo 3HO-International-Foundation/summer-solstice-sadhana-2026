@@ -1,7 +1,7 @@
 {
-  "_comment": "Dummy WSOL26 bundle for local testing. Event metadata (name, dates, venue) and the White Tantric Yoga days (Dec 17-19) mirror the real registration system. The PROGRAM, VENUES and TEACHERS are the official Winter Solstice 2026 program as read from the programming team's master sheet, written by scripts/wsol26-official-program.mjs (reading decisions and open questions in docs/WSOL26-PROGRAM.md); items tagged 'To be announced' are the ones the sheet leaves open. Info pages and menus are interim. Venue map pins are measured on the real map artwork (references/winter-solstice-map-revised-v5.jpg, served by the mock as /photos/wsol26-map.jpg). Served by scripts/mock-backend.mjs and convertible to CSV with scripts/fixture-to-csv.mjs. See docs/CONTENT-MODEL.md.",
+  "_comment": "Dummy WSOL26 bundle for local testing. Event metadata (name, dates, venue) and the White Tantric Yoga days (Dec 17-19) mirror the real registration system. The PROGRAM, VENUES and TEACHERS are the official Winter Solstice 2026 program as read from the programming team's master sheet, written by scripts/wsol26-official-program.mjs (reading decisions and open questions in docs/WSOL26-PROGRAM.md); items tagged 'To be announced' are the ones the sheet leaves open. Info pages and menus are interim. Venue map pins are measured on the real map artwork (references/winter-solstice-map-revised-v6.jpg, served by the mock as /photos/wsol26-map.jpg). Served by scripts/mock-backend.mjs and convertible to CSV with scripts/fixture-to-csv.mjs. See docs/CONTENT-MODEL.md.",
   "ok": true,
-  "version": 24,
+  "version": 25,
   "event": {
     "slug": "wsol26",
     "name": "Winter Solstice Sadhana Celebration 2026",
@@ -1408,7 +1408,7 @@
     },
     {
       "id": "cabins-8-13",
-      "name": "CABINS 8–13",
+      "name": "CABINS 9–13",
       "mapPoint": {
         "x": 72.9,
         "y": 47.6
@@ -1481,7 +1481,7 @@
       "description": "Temporary stop for safe and easy drop-off and pick-up, beside the Kitchen.",
       "mapPoint": {
         "x": 33.5,
-        "y": 44.2
+        "y": 42.2
       },
       "color": "#1d4e89",
       "number": 25,
@@ -1528,7 +1528,7 @@
       "name": "SENIOR PARKING · ENTRANCE",
       "description": "For older adults who can walk but need a shorter distance, near the camp entrance.",
       "mapPoint": {
-        "x": 32.5,
+        "x": 33.5,
         "y": 27.4
       },
       "color": "#1f5fa8",
@@ -1552,11 +1552,35 @@
       "name": "THE L",
       "description": "Two roofed spaces in an L shape past the parking field. Inco Park's activities move here in bad weather.",
       "mapPoint": {
-        "x": 74.2,
-        "y": 13.3
+        "x": 70,
+        "y": 13.5
       },
       "color": "#2f8fe0",
       "number": 31,
+      "kind": "landmark"
+    },
+    {
+      "id": "admin",
+      "name": "ADMIN",
+      "description": "Camp administration, at the top of the camp between the entrance and cabins 1–5.",
+      "mapPoint": {
+        "x": 50.1,
+        "y": 22.6
+      },
+      "color": "#9b2d22",
+      "number": 32,
+      "kind": "landmark"
+    },
+    {
+      "id": "public-restroom",
+      "name": "PUBLIC RESTROOM & SHOWERS",
+      "description": "Restrooms and showers open to everyone, in cabin 8 beside the Gurdwara.",
+      "mapPoint": {
+        "x": 74.6,
+        "y": 43.9
+      },
+      "color": "#3a3a3a",
+      "number": 33,
       "kind": "landmark"
     }
   ],

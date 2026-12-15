@@ -369,6 +369,33 @@ const MAP_V5 = [
 const mapV5Ids = new Set(MAP_V5.map((v) => v.id));
 fixture.venues = fixture.venues.filter((v) => !mapV5Ids.has(v.id)).concat(MAP_V5);
 
+// The map of 2026-12-14 (references/wsol26-map-2026-12-14.png, published as
+// references/winter-solstice-map-revised-v6.jpg, same 1496×1051 frame; pins measured on it):
+// - the red building at the top is labelled ADMIN: it gets a pin;
+// - cabin 8, beside the Gurdwara, is now the PUBLIC RESTROOM & SHOWERS (grey block, arrow and
+//   label; the tree that stood there is gone): new pin on cabin 8, and the cabins pin says 9–13
+//   (its id stays `cabins-8-13`);
+// - the soccer pitches, the no-cars sign and THE L shifted left on the parking field: the pin follows;
+// - the drop-off sign is now a walking figure, a little higher; the senior-parking sign by the
+//   entrance a little to the right: both pins follow;
+// - Inco Park is drawn as sand instead of lawn, parking arrows and a redrawn First Aid label
+//   change no pin. Cabin 29 lost its number (still housing, no pin).
+const byId = (id) => {
+  const venue = fixture.venues.find((v) => v.id === id);
+  if (!venue) throw new Error(`fixture has no ${id} venue`);
+  return venue;
+};
+byId("cabins-8-13").name = "CABINS 9–13";
+byId("the-l").mapPoint = { x: 70.0, y: 13.5 };
+byId("drop-off-zone").mapPoint = { x: 33.5, y: 42.2 };
+byId("senior-parking-entrance").mapPoint = { x: 33.5, y: 27.4 };
+const MAP_V6 = [
+  { id: "admin", name: "ADMIN", description: "Camp administration, at the top of the camp between the entrance and cabins 1–5.", mapPoint: { x: 50.1, y: 22.6 }, color: "#9b2d22", number: 32, kind: "landmark" },
+  { id: "public-restroom", name: "PUBLIC RESTROOM & SHOWERS", description: "Restrooms and showers open to everyone, in cabin 8 beside the Gurdwara.", mapPoint: { x: 74.6, y: 43.9 }, color: "#3a3a3a", number: 33, kind: "landmark" },
+];
+const mapV6Ids = new Set(MAP_V6.map((v) => v.id));
+fixture.venues = fixture.venues.filter((v) => !mapV6Ids.has(v.id)).concat(MAP_V6);
+
 // Teachers: the 12 presenters production first carried (same ids, so the CSV
 // updates rather than duplicates), the ones the sheet names that the summer
 // booklet data already knows, and the new ones from the Teacher Needs tab.
@@ -416,7 +443,7 @@ for (const item of items) {
 items.sort((a, b) => a.date.localeCompare(b.date) || a.startTime.localeCompare(b.startTime) || (a.endTime ?? "").localeCompare(b.endTime ?? "") || a.title.localeCompare(b.title));
 fixture.program = items;
 fixture.version = (fixture.version ?? 0) + 1;
-fixture._comment = "Dummy WSOL26 bundle for local testing. Event metadata (name, dates, venue) and the White Tantric Yoga days (Dec 17-19) mirror the real registration system. The PROGRAM, VENUES and TEACHERS are the official Winter Solstice 2026 program as read from the programming team's master sheet, written by scripts/wsol26-official-program.mjs (reading decisions and open questions in docs/WSOL26-PROGRAM.md); items tagged 'To be announced' are the ones the sheet leaves open. Info pages and menus are interim. Venue map pins are measured on the real map artwork (references/winter-solstice-map-revised-v5.jpg, served by the mock as /photos/wsol26-map.jpg). Served by scripts/mock-backend.mjs and convertible to CSV with scripts/fixture-to-csv.mjs. See docs/CONTENT-MODEL.md.";
+fixture._comment = "Dummy WSOL26 bundle for local testing. Event metadata (name, dates, venue) and the White Tantric Yoga days (Dec 17-19) mirror the real registration system. The PROGRAM, VENUES and TEACHERS are the official Winter Solstice 2026 program as read from the programming team's master sheet, written by scripts/wsol26-official-program.mjs (reading decisions and open questions in docs/WSOL26-PROGRAM.md); items tagged 'To be announced' are the ones the sheet leaves open. Info pages and menus are interim. Venue map pins are measured on the real map artwork (references/winter-solstice-map-revised-v6.jpg, served by the mock as /photos/wsol26-map.jpg). Served by scripts/mock-backend.mjs and convertible to CSV with scripts/fixture-to-csv.mjs. See docs/CONTENT-MODEL.md.";
 
 writeFileSync(FIXTURE, `${JSON.stringify(fixture, null, 2)}\n`);
 
