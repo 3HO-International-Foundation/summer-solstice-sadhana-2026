@@ -1,7 +1,7 @@
 {
   "_comment": "Dummy WSOL26 bundle for local testing. Event metadata (name, dates, venue) and the White Tantric Yoga days (Dec 17-19) mirror the real registration system. The PROGRAM, VENUES and TEACHERS are the official Winter Solstice 2026 program as read from the programming team's master sheet, written by scripts/wsol26-official-program.mjs (reading decisions and open questions in docs/WSOL26-PROGRAM.md); items tagged 'To be announced' are the ones the sheet leaves open. Info pages and menus are interim. Venue map pins are measured on the real map artwork (references/winter-solstice-map-revised-v6.jpg, served by the mock as /photos/wsol26-map.jpg). Served by scripts/mock-backend.mjs and convertible to CSV with scripts/fixture-to-csv.mjs. See docs/CONTENT-MODEL.md.",
   "ok": true,
-  "version": 27,
+  "version": 28,
   "event": {
     "slug": "wsol26",
     "name": "Winter Solstice Sadhana Celebration 2026",
@@ -42,10 +42,10 @@
       "day": "Tuesday",
       "startTime": "13:30",
       "endTime": "14:00",
-      "title": "Yogi Bhajan Video",
-      "category": "Lecture",
+      "title": "Yogi Bhajan Message and Langar",
+      "category": "Gurdwara",
       "location": "GURDWARA",
-      "description": "A video of Yogi Bhajan, shown at the Gurdwara during the Kirtan's last half hour."
+      "description": "A message from Yogi Bhajan and langar at the Gurdwara, during the Kirtan's last half hour."
     },
     {
       "id": "2026-12-15-1400-gurdwara",
