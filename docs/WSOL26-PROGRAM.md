@@ -201,6 +201,14 @@ drawing them over it. Fixture v24 → v25:
   fresh install's first discovery fetches, is served by nginx as `STALE` content version 36
   (v3 map, 21 venues) and does not refresh. The app then syncs with `since=36` and gets v44, so
   attendees end up current, but that URL should be purged (and REST excluded from the page cache).
+  Tried on 2026-12-14 without success: nginx-helper's `purge_url()` (its `get_request` method
+  sends `GET /purge/<path>` and drops the query string), a direct
+  `GET /purge/wp-json/3ho-solstice/v1/sync?event=winter-solstice-2026` from the server (HTTP 412:
+  no such key, so the entry is stored under another cache key), and `wp nginx-helper purge-all`
+  is no way out either (it empties `/var/run/nginx-cache`, which this account cannot see). The
+  fresh response carries `Set-Cookie: _fbp`, which likely keeps nginx from replacing the stale
+  entry. Left: purge from the hosting panel, or have discovery fetch `…&since=0` in the next
+  native build.
 
 ## What changed on 2026-12-14 (later): the sheet's Wednesday and Sunday venues, and The L
 
