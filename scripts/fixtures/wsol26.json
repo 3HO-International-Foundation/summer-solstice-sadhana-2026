@@ -1,7 +1,7 @@
 {
-  "_comment": "Dummy WSOL26 bundle for local testing. Event metadata (name, dates, venue) and the White Tantric Yoga days (Dec 17-19) mirror the real registration system. The PROGRAM, VENUES and TEACHERS are the official Winter Solstice 2026 program as read from the programming team's master sheet, written by scripts/wsol26-official-program.mjs (reading decisions and open questions in docs/WSOL26-PROGRAM.md); items tagged 'To be announced' are the ones the sheet leaves open. Info pages and menus are interim. Venue map pins are measured on the real map artwork (references/winter-solstice-map-revised-v6.jpg, served by the mock as /photos/wsol26-map.jpg). Served by scripts/mock-backend.mjs and convertible to CSV with scripts/fixture-to-csv.mjs. See docs/CONTENT-MODEL.md.",
+  "_comment": "Dummy WSOL26 bundle for local testing. Event metadata (name, dates, venue) and the White Tantric Yoga days (Dec 17-19) mirror the real registration system. The PROGRAM, VENUES and TEACHERS are the official Winter Solstice 2026 program as read from the programming team's master sheet, written by scripts/wsol26-official-program.mjs (reading decisions and open questions in docs/WSOL26-PROGRAM.md); items tagged 'To be announced' are the ones the sheet leaves open. Info pages and menus are interim. Venue map pins are measured on the real map artwork (references/winter-solstice-map-revised-v7.jpg, served by the mock as /photos/wsol26-map.jpg). Served by scripts/mock-backend.mjs and convertible to CSV with scripts/fixture-to-csv.mjs. See docs/CONTENT-MODEL.md.",
   "ok": true,
-  "version": 29,
+  "version": 30,
   "event": {
     "slug": "wsol26",
     "name": "Winter Solstice Sadhana Celebration 2026",
@@ -1397,14 +1397,15 @@
     },
     {
       "id": "tent-camping",
-      "name": "TENT CAMPING",
+      "name": "WET CAMPING",
       "mapPoint": {
         "x": 85.6,
         "y": 29.7
       },
       "color": "#5aa84a",
       "number": 17,
-      "kind": "landmark"
+      "kind": "landmark",
+      "description": "Flooded: no camping here. Tent camping moved to Dry Camping, below the Flag Pole."
     },
     {
       "id": "inco-park",
@@ -1604,6 +1605,18 @@
       },
       "color": "#3a3a3a",
       "number": 33,
+      "kind": "landmark"
+    },
+    {
+      "id": "dry-camping",
+      "name": "DRY CAMPING",
+      "description": "Tent camping area, below the Flag Pole and above the Waterfront. It replaces the flooded Wet Camping area.",
+      "mapPoint": {
+        "x": 56.1,
+        "y": 63.8
+      },
+      "color": "#5aa84a",
+      "number": 34,
       "kind": "landmark"
     }
   ],

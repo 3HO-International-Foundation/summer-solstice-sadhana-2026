@@ -14,7 +14,7 @@ waterfront,WATERFRONT,Dock on the Natural Sarovar.,46.7,69.9,#8b5a2b,12,,landmar
 office,REGISTRATION,"Registration and check-in, in the same space as the Bazaar and the Yogi Tea Café, next to First Aid.",40.3,62.4,#9b2d22,14,,landmark
 camp-entrance,CAMP ENTRANCE,,29.4,10.5,#7a7a7a,15,,landmark
 parking-lot,PARKING LOT,,56.1,9.5,#4c9a3c,16,,landmark
-tent-camping,TENT CAMPING,,85.6,29.7,#5aa84a,17,,landmark
+tent-camping,WET CAMPING,"Flooded: no camping here. Tent camping moved to Dry Camping, below the Flag Pole.",85.6,29.7,#5aa84a,17,,landmark
 inco-park,INCO PARK,"Open lawn for circles and outdoor classes. In bad weather, activities here move to The L.",54.5,36,#4c9a3c,18,,venue
 cabins-1-7,CABINS 1–7 & 30,,68.9,27.6,#4a8f3f,19,,landmark
 cabins-8-13,CABINS 9–13,,72.9,47.6,#4a8f3f,20,,landmark
@@ -32,3 +32,4 @@ senior-parking-cabins,SENIOR PARKING · CABINS 12–13,"For older adults who can
 the-l,THE L,Two roofed spaces in an L shape past the parking field. Inco Park's activities move here in bad weather.,70,13.5,#2f8fe0,31,,landmark
 admin,ADMIN,"Camp administration, at the top of the camp between the entrance and cabins 1–5.",50.1,22.6,#9b2d22,32,,landmark
 public-restroom,PUBLIC RESTROOM & SHOWERS,"Restrooms and showers open to everyone, in cabin 8 beside the Gurdwara.",74.6,43.9,#3a3a3a,33,,landmark
+dry-camping,DRY CAMPING,"Tent camping area, below the Flag Pole and above the Waterfront. It replaces the flooded Wet Camping area.",56.1,63.8,#5aa84a,34,,landmark

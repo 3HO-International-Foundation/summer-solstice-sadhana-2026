@@ -400,6 +400,21 @@ const MAP_V6 = [
 const mapV6Ids = new Set(MAP_V6.map((v) => v.id));
 fixture.venues = fixture.venues.filter((v) => !mapV6Ids.has(v.id)).concat(MAP_V6);
 
+// The map of 2026-12-15 (references/wsol26-map-2026-12-15.png, published as
+// references/winter-solstice-map-revised-v7.jpg, same frame): the tent camping area flooded.
+// The artwork labels it WET CAMPING and adds DRY CAMPING below the Flag Pole, where camping
+// moved. The old area keeps its pin (id `tent-camping`) under the new name, with a note; Dry
+// Camping gets a new pin on its label. The ADMIN and FLAG POLE labels are redrawn in place.
+Object.assign(byId("tent-camping"), {
+  name: "WET CAMPING",
+  description: "Flooded: no camping here. Tent camping moved to Dry Camping, below the Flag Pole.",
+});
+const MAP_V7 = [
+  { id: "dry-camping", name: "DRY CAMPING", description: "Tent camping area, below the Flag Pole and above the Waterfront. It replaces the flooded Wet Camping area.", mapPoint: { x: 56.1, y: 63.8 }, color: "#5aa84a", number: 34, kind: "landmark" },
+];
+const mapV7Ids = new Set(MAP_V7.map((v) => v.id));
+fixture.venues = fixture.venues.filter((v) => !mapV7Ids.has(v.id)).concat(MAP_V7);
+
 // Teachers: the 12 presenters production first carried (same ids, so the CSV
 // updates rather than duplicates), the ones the sheet names that the summer
 // booklet data already knows, and the new ones from the Teacher Needs tab.
@@ -447,7 +462,7 @@ for (const item of items) {
 items.sort((a, b) => a.date.localeCompare(b.date) || a.startTime.localeCompare(b.startTime) || (a.endTime ?? "").localeCompare(b.endTime ?? "") || a.title.localeCompare(b.title));
 fixture.program = items;
 fixture.version = (fixture.version ?? 0) + 1;
-fixture._comment = "Dummy WSOL26 bundle for local testing. Event metadata (name, dates, venue) and the White Tantric Yoga days (Dec 17-19) mirror the real registration system. The PROGRAM, VENUES and TEACHERS are the official Winter Solstice 2026 program as read from the programming team's master sheet, written by scripts/wsol26-official-program.mjs (reading decisions and open questions in docs/WSOL26-PROGRAM.md); items tagged 'To be announced' are the ones the sheet leaves open. Info pages and menus are interim. Venue map pins are measured on the real map artwork (references/winter-solstice-map-revised-v6.jpg, served by the mock as /photos/wsol26-map.jpg). Served by scripts/mock-backend.mjs and convertible to CSV with scripts/fixture-to-csv.mjs. See docs/CONTENT-MODEL.md.";
+fixture._comment = "Dummy WSOL26 bundle for local testing. Event metadata (name, dates, venue) and the White Tantric Yoga days (Dec 17-19) mirror the real registration system. The PROGRAM, VENUES and TEACHERS are the official Winter Solstice 2026 program as read from the programming team's master sheet, written by scripts/wsol26-official-program.mjs (reading decisions and open questions in docs/WSOL26-PROGRAM.md); items tagged 'To be announced' are the ones the sheet leaves open. Info pages and menus are interim. Venue map pins are measured on the real map artwork (references/winter-solstice-map-revised-v7.jpg, served by the mock as /photos/wsol26-map.jpg). Served by scripts/mock-backend.mjs and convertible to CSV with scripts/fixture-to-csv.mjs. See docs/CONTENT-MODEL.md.";
 
 writeFileSync(FIXTURE, `${JSON.stringify(fixture, null, 2)}\n`);
 

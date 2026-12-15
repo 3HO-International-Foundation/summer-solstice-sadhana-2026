@@ -175,6 +175,20 @@ app's web deployment, so they show in both places.
 - The Gurdwara set-up checklist and everything personal in Teacher Needs (emails, phones,
   lesson plans, equipment).
 
+## What changed on 2026-12-15: the camping area flooded (map v7)
+
+The tent camping area by the Gurdwara flooded and camping moved below the Flag Pole. The new
+artwork (`references/wsol26-map-2026-12-15.png`, published as
+`references/winter-solstice-map-revised-v7.jpg`, same 1496×1051 frame) labels the old area
+**WET CAMPING** and adds **DRY CAMPING** between the Flag Pole and the Waterfront; the ADMIN and
+FLAG POLE labels are only redrawn in place (pixel diff against v6). Fixture v29 → v30:
+
+- Pin 17 (id `tent-camping`, unchanged so nothing else breaks) is renamed **WET CAMPING**, with
+  the note "Flooded: no camping here. Tent camping moved to Dry Camping, below the Flag Pole."
+- New landmark pin 34, **DRY CAMPING** (`dry-camping`), on its label (56.1/63.8).
+- No info page mentions the camping areas, so nothing else changes.
+- **Production:** see below once published.
+
 ## What changed on 2026-12-15: Tuesday's Kirtan
 
 Added on the day by the owner (not in the sheet): **Kirtan** with Livtar Singh, Tue 15
