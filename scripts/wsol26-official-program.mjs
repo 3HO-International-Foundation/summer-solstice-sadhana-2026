@@ -176,8 +176,9 @@ let d = "2026-12-15";
 add(d, "13:00", "20:00", "Arrival & Registration", { id: `${d}-1300-arrival-registration`, category: "Logistics", location: OFFICE, description: CHECKIN }); // from 1:00 PM (owner, 2026-11-23; the sheet says 2-8 pm)
 gurdwara(d, "14:00", "17:30", GURD_TUE);
 add(d, "13:00", "14:00", "Kirtan", { category: "Music", location: GURDWARA, facilitator: "Livtar Singh", description: "Kirtan with Livtar Singh at the Gurdwara, before the Gurdwara opens the Solstice at 2:00 PM." }); // added the day itself (owner, 2026-12-15)
-// Renamed from "Yogi Bhajan Video" the same day (owner, 2026-12-15); id pinned. Overlaps the Kirtan on purpose.
-add(d, "13:30", "14:00", "Yogi Bhajan Message and Langar", { id: `${d}-1330-yogi-bhajan-video`, category: "Gurdwara", location: GURDWARA, description: "A message from Yogi Bhajan and langar at the Gurdwara, during the Kirtan's last half hour." });
+// Renamed from "Yogi Bhajan Video", then "… Message and Langar", the same day (owner, 2026-12-15);
+// id pinned. Overlaps the Kirtan on purpose.
+add(d, "13:30", "14:00", "Yogi Bhajan Lecture and Gurdwara", { id: `${d}-1330-yogi-bhajan-video`, category: "Gurdwara", location: GURDWARA, description: "A Yogi Bhajan lecture at the Gurdwara, during the Kirtan's last half hour." });
 meal(d, "17:30", "18:30", "Langar", DINNER_LANGAR, { id: `${d}-1730-dinner` }); // "Instead of Dinner put Langar" (owner, 2026-11-23)
 karmaYoga(d);
 add(d, "19:30", "21:00", "Opening Circle", { category: "Community", location: TANTRIC, description: OPENING });

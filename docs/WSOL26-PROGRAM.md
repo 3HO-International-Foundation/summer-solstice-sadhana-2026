@@ -187,6 +187,7 @@ Later the same morning: **Yogi Bhajan Video**, 1:30–2:00 PM, also at the Gurdw
 Kirtan until 2:00. Fixture v27, 95 items; content version 46.
 Renamed the same day to **Yogi Bhajan Message and Langar** (category *Gurdwara*; id pinned to
 `2026-12-15-1330-yogi-bhajan-video`). Fixture v28; content version 47.
+Then renamed **Yogi Bhajan Lecture and Gurdwara** (same id). Fixture v29; content version 48.
 
 ## What changed on 2026-12-14 (evening): the map v6
 
