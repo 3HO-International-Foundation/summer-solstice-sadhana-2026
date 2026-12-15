@@ -187,7 +187,12 @@ FLAG POLE labels are only redrawn in place (pixel diff against v6). Fixture v29 
   the note "Flooded: no camping here. Tent camping moved to Dry Camping, below the Flag Pole."
 - New landmark pin 34, **DRY CAMPING** (`dry-camping`), on its label (56.1/63.8).
 - No info page mentions the camping areas, so nothing else changes.
-- **Production:** see below once published.
+- **Production (2026-12-15):** same `apply.php` as v6 (`~/wsol26-map-v7-20261215/` on the
+  server; dry run, then `go`): the JPG is attachment 105129
+  (`/wp-content/uploads/2026/12/winter-solstice-map-revised-v7.jpg`), set as event 3's
+  `map_image`; the 34 venues upserted (nothing retired; no id held by another event); content
+  version 49. Backup: `~/db-backups/ssa-before-wsol26-map-v7-20261215.sql`. `sync?…&since=1`
+  returns v49 with the v7 map and both camping pins.
 
 ## What changed on 2026-12-15: Tuesday's Kirtan
 
