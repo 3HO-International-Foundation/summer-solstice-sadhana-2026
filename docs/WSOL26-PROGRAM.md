@@ -175,6 +175,13 @@ app's web deployment, so they show in both places.
 - The Gurdwara set-up checklist and everything personal in Teacher Needs (emails, phones,
   lesson plans, equipment).
 
+## What changed on 2026-12-15: Tuesday's Kirtan
+
+Added on the day by the owner (not in the sheet): **Kirtan** with Livtar Singh, Tue 15
+1:00–2:00 PM at the Gurdwara (venue confirmed by the owner), right before the Gurdwara opens
+the Solstice. Fixture v25 → v26, 94 items. Imported 2026-12-15 with `wp ssa seed` (that one
+row, upsert; content version 45); the program page's cache was purged and shows it.
+
 ## What changed on 2026-12-14 (evening): the map v6
 
 A new map came in (`references/wsol26-map-2026-12-14.png`, published as
