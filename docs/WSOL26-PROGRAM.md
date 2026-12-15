@@ -191,8 +191,16 @@ drawing them over it. Fixture v24 → v25:
   **Senior Parking · Entrance** 32.5 → 33.5 in x.
 - **No pin change:** Inco Park is drawn as sand instead of lawn, arrows mark the parking field's
   way in and out, the First Aid label is redrawn, Cabin 29 lost its number (housing, no pin).
-- **Production:** pending — upload the JPG, set it as event 3's `map_image`, and upsert the 33
-  venues with `wp ssa seed` (no `--replace`; nothing is retired).
+- **Production (2026-12-14):** an `apply.php` like v4's (`~/wsol26-map-v6-20261214/` on the
+  server; dry run first, then `go`) uploaded the JPG as attachment 105094
+  (`/wp-content/uploads/2026/12/winter-solstice-map-revised-v6.jpg`), set it as event 3's
+  `map_image`, and upserted the 33 venues (add or update, nothing retired; no id held by another
+  event); content version 44. Backup: `~/db-backups/ssa-before-wsol26-map-v6-20261214.sql`.
+  `sync?…&since=N` returns v44 with the v6 map and the new pins.
+- **Stale cache found:** the bare `sync?event=winter-solstice-2026` URL (no `since`), which a
+  fresh install's first discovery fetches, is served by nginx as `STALE` content version 36
+  (v3 map, 21 venues) and does not refresh. The app then syncs with `since=36` and gets v44, so
+  attendees end up current, but that URL should be purged (and REST excluded from the page cache).
 
 ## What changed on 2026-12-14 (later): the sheet's Wednesday and Sunday venues, and The L
 
