@@ -182,6 +182,10 @@ Added on the day by the owner (not in the sheet): **Kirtan** with Livtar Singh, 
 the Solstice. Fixture v25 → v26, 94 items. Imported 2026-12-15 with `wp ssa seed` (that one
 row, upsert; content version 45); the program page's cache was purged and shows it.
 
+Later the same morning: **Yogi Bhajan Video**, 1:30–2:00 PM, also at the Gurdwara (category
+*Lecture*). It overlaps the Kirtan's last half hour on purpose: the owner chose to keep the
+Kirtan until 2:00. Fixture v27, 95 items; content version 46.
+
 ## What changed on 2026-12-14 (evening): the map v6
 
 A new map came in (`references/wsol26-map-2026-12-14.png`, published as
