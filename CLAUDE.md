@@ -193,12 +193,14 @@ Current intended behavior:
   - `maximumScale: 1`
   - `userScalable: false`
 - The map itself has app-style internal zoom controls in `src/app/map/map-viewer.tsx`:
-  - Zoom out button
-  - Zoom in button
-  - percentage indicator
+  - one bar under the map: zoom out · percentage · zoom in
   - internal pinch-to-zoom on the map container
-  - current range: 50% to 300%
+  - current range: 30% (or the overview zoom, when lower) to 300%
   - current step: 25%
+- The map frame takes the image's proportions (`aspect-ratio` from its dimensions, capped at
+  `min(58vh, 44rem)`), and the overview zoom fits the whole map edge to edge, so a landscape
+  map no longer opens with empty bands above and below. Synced maps are measured on load; the
+  built-in `camp-map.png` uses `MAP_WIDTH`/`MAP_HEIGHT`, which must match the file (1266×1110).
 - The map content is positioned with a CSS `translate3d()` inside an `overflow: hidden` viewport;
   the viewer keeps an `offset` (the scroll position it replaces) and clamps it to the map bounds.
 - `.app-map-scroll` in `src/app/globals.css` sets `touch-action: none` and disables selection/image

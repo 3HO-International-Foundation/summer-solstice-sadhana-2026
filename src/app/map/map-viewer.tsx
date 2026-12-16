@@ -6,7 +6,8 @@ import type React from "react";
 import type { Venue } from "@/lib/types";
 
 const MAP_WIDTH = 1266;
-const MAP_HEIGHT = 1204;
+const MAP_HEIGHT = 1110;
+/** Zoom-out floor; a map whose overview needs less (a wide image on a phone) gets that instead. */
 const MIN_ZOOM = 0.3;
 const MAX_ZOOM = 3;
 const ZOOM_STEP = 0.25;
@@ -31,7 +32,7 @@ export type MapLegendItem = {
   featured?: number;
 };
 
-// Built-in Ram Das Puri legend, measured in pixels on the 1266×1204 map.
+// Built-in Ram Das Puri legend, in pixels on public/images/camp-map.png (1266×1110).
 const builtinPins: { number: number; name: string; short?: string; detail?: string; color: string; px: number; py: number; featured?: number }[] = [
   { number: 1, name: "SSS Cabin", color: "#e8a323", px: 434, py: 424 },
   { number: 2, name: "Cool Room", color: "#88aa50", px: 574, py: 397, featured: 3 },
@@ -132,6 +133,8 @@ export function MapViewer({
   const pendingOffsetRef = useRef<{ x: number; y: number; animate: boolean } | null>(null);
   // Running fling animation (requestAnimationFrame id), 0 when idle.
   const flingRef = useRef(0);
+  // Lowest zoom allowed: MIN_ZOOM, or the overview zoom when that is lower.
+  const minZoomRef = useRef(MIN_ZOOM);
   dimsRef.current = dims;
 
   const scaledWidth = Math.round(dims.w * zoom);
@@ -183,7 +186,7 @@ export function MapViewer({
    */
   const setZoomAt = (nextZoom: number, anchor: { x: number; y: number }, screen: { x: number; y: number }, animate = false) => {
     stopFling();
-    const z = clamp(nextZoom, MIN_ZOOM, MAX_ZOOM);
+    const z = clamp(nextZoom, minZoomRef.current, MAX_ZOOM);
     const target = { x: anchor.x * z - screen.x, y: anchor.y * z - screen.y };
     if (Math.abs(z - zoomRef.current) > 0.0005) {
       pendingOffsetRef.current = { ...target, animate };
@@ -211,12 +214,17 @@ export function MapViewer({
     setZoomAt(next, mapPointAt(center), center);
   };
 
+  /**
+   * Zoom that shows the whole map. The frame takes the map's proportions (see
+   * the container's aspect-ratio), so this fills it edge to edge; only a map
+   * taller than the frame's max height leaves room at the sides.
+   */
   const getFitZoom = () => {
     const el = containerRef.current;
     if (!el) return 1;
-    const fitWidth = (el.clientWidth - 16) / dims.w;
-    const fitHeight = (el.clientHeight - 16) / dims.h;
-    return clamp(Math.min(fitWidth, fitHeight), MIN_ZOOM, MAX_ZOOM);
+    const fit = Math.min(el.clientWidth / dims.w, el.clientHeight / dims.h);
+    minZoomRef.current = Math.min(MIN_ZOOM, fit);
+    return clamp(fit, minZoomRef.current, MAX_ZOOM);
   };
 
   const centerMap = (nextZoom = zoomRef.current, animate = true) => {
@@ -461,14 +469,9 @@ export function MapViewer({
     <>
       <div className="card overflow-hidden rounded-2xl p-0">
         <div className="border-b border-sky-900/10 bg-linear-to-r from-sky-50 via-white to-orange-50 px-3 py-3 sm:px-4">
-          <div className="flex items-center justify-between gap-3">
-            <div>
-              <p className="text-xs font-black uppercase tracking-[0.16em] text-[#f39200]">{eyebrow}</p>
-              <h2 className="mt-0.5 text-lg font-black leading-tight text-slate-950">{title}</h2>
-            </div>
-            <div className="inline-flex h-10 min-w-16 items-center justify-center rounded-full bg-white px-3 text-sm font-black text-[#2f62b6] shadow-sm ring-1 ring-sky-900/10">
-              {Math.round(zoom * 100)}%
-            </div>
+          <div>
+            <p className="text-xs font-black uppercase tracking-[0.16em] text-[#f39200]">{eyebrow}</p>
+            <h2 className="mt-0.5 text-lg font-black leading-tight text-slate-950">{title}</h2>
           </div>
           <div className="mt-3 flex flex-wrap items-center gap-2">
             <button
@@ -528,7 +531,10 @@ export function MapViewer({
         <div className="relative">
           <div
             ref={containerRef}
-            className="app-map-scroll relative h-[58vh] min-h-[22rem] max-h-[44rem] cursor-grab overflow-hidden bg-[#f3ead8] active:cursor-grabbing"
+            className="app-map-scroll relative max-h-[min(58vh,44rem)] min-h-48 cursor-grab overflow-hidden bg-[#f3ead8] active:cursor-grabbing"
+            // The frame has the map's proportions, so the overview fills it
+            // with no empty band; a tall map is capped by max-height instead.
+            style={{ aspectRatio: `${dims.w} / ${dims.h}` }}
             onPointerDown={onPointerDown}
             onPointerMove={onPointerMove}
             onPointerUp={onPointerUp}
@@ -613,16 +619,22 @@ export function MapViewer({
               ) : null}
             </div>
           </div>
-          <div className="absolute bottom-3 right-3 z-20 flex min-h-11 items-center gap-1 rounded-full bg-white/95 p-1 shadow-lg ring-1 ring-sky-900/10 backdrop-blur">
+        </div>
+        {/* Zoom controls sit under the map, out of its way: − · percentage · + in one pill. */}
+        <div className="flex justify-center border-t border-sky-900/10 bg-white/70 px-3 py-2.5">
+          <div className="flex min-h-11 items-center gap-1 rounded-full bg-white p-1 shadow-sm ring-1 ring-sky-900/10">
             <button
               type="button"
               onClick={() => applyZoom(zoom - ZOOM_STEP)}
-              disabled={zoom <= MIN_ZOOM}
+              disabled={zoom <= minZoomRef.current + 0.001}
               className="inline-flex h-9 w-9 items-center justify-center rounded-full bg-sky-50 text-[#2f62b6] transition active:scale-95 disabled:opacity-40"
               aria-label="Zoom out map"
             >
               <Minus className="h-4 w-4" />
             </button>
+            <span className="min-w-16 text-center text-sm font-black tabular-nums text-[#2f62b6]" aria-live="polite">
+              {Math.round(zoom * 100)}%
+            </span>
             <button
               type="button"
               onClick={() => applyZoom(zoom + ZOOM_STEP)}
