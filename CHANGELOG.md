@@ -10,6 +10,10 @@ ships, its `Unreleased` bullets move into a dated section below — newest on to
 
 ## [Unreleased]
 
+## [2026-12-16] — app 1.1 (iOS build 7, Android versionCode 5), cache v97
+
+Web deployed to solstice.3ho.org on 2026-12-16. First store build since 1.0 (6) of 2026-09-23, so it also brings the teacher photo on program cards (cache v91) and everything below to the native apps.
+
 ### Changed
 
 - **WSOL26: Sat Bir Singh's workshop moves to the Bazaar** (content only, no cache bump; fixture v30 → v31) — *Understanding the Science and Research on Yoga* (Wed Dec 16, 9:45–11:00 AM) is now at the BAZAAR / YOGI TEA CAFÉ instead of the Churuata, moved by the owner on the day; same id, so favorites and reminders keep working. Imported into production on 2026-12-16 with `wp ssa seed` (content version 51). See [docs/WSOL26-PROGRAM.md](docs/WSOL26-PROGRAM.md).
