@@ -50,6 +50,28 @@ npx cap open ios       # Xcode
 npx cap open android   # Android Studio
 ```
 
+### Full page loads of a route
+
+The export writes one HTML file per route (`out/program.html`, `out/program/<id>.html`),
+but Capacitor's own routing answers **every** path without an extension with
+`index.html`. Client-side navigation never asks for those paths, but a full page load
+does: iOS reloads the web view at its current URL after killing the web process in the
+background, and Next.js falls back to a hard navigation when a client navigation fails.
+With the default routing the app Home rendered under `/program`, Next.js cached that
+tree for the URL, and every later link to Program showed the Home until a restart.
+
+So both shells map an extensionless path to its exported page when one exists, and
+fall back to `index.html` otherwise:
+
+- iOS: `ios/App/App/AppViewController.swift` (`StaticExportRouter`), set as the custom
+  class of the view controller in `Main.storyboard`.
+- Android: `StaticExportWebViewClient.java`, installed by `MainActivity`. It rewrites
+  the request to `<path>.html` and lets Capacitor's local server answer it, so the
+  bridge script is still injected.
+
+To check it, open Program, then force a reload (Safari Web Inspector or Chrome
+`chrome://inspect` → reload): the Program screen must come back, not the Home.
+
 ## Capabilities and where they live
 
 | Capability | Layer | Notes |
