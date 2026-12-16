@@ -193,9 +193,9 @@ meal(d, "07:15", "08:15", "Breakfast");
 meditationKY(d);
 kids(d);
 // Chris Maanas in the Tantric Shelter (sheet, 2026-12-14; Inco Park since the red cells of
-// 2026-12-09, the Tree Pavilion before). Sat Bir Singh stays at the Churuata.
+// 2026-12-09, the Tree Pavilion before).
 cls(d, "09:45", "11:00", "Raising the Heart with our Inner Sun Power", "Kriya and Meditation", TANTRIC, CHRIS, { description: D_CHRIS });
-cls(d, "09:45", "11:00", "Understanding the Science and Research on Yoga", "Lecture", CHURUATA, SAT_BIR, { description: D_SAT_BIR });
+cls(d, "09:45", "11:00", "Understanding the Science and Research on Yoga", "Lecture", YOGI_TEA, SAT_BIR, { description: D_SAT_BIR }); // moved to the Bazaar on the day (owner, 2026-12-16; was Churuata)
 cls(d, "11:15", "12:30", "Mera Man Loche: The Soul's Longing for the Guru", "Mantras", TANTRIC, SAT_NAM, { description: D_SAT_NAM, language: "English / Spanish" }); // the slot the sheet first called "SDI"; Tantric Shelter (sheet, 2026-12-14; was Churuata)
 cls(d, "11:15", "12:30", "IKYTA Time: Under the Tree", "Workshop", TREE, RAI, { id: `${d}-1115-ikyta-day`, description: IKYTA }); // was "IKYTA Day" (sheet, red 2026-12-09)
 meal(d, "12:30", "13:45", "Lunch", LUNCH);

@@ -175,6 +175,14 @@ app's web deployment, so they show in both places.
 - The Gurdwara set-up checklist and everything personal in Teacher Needs (emails, phones,
   lesson plans, equipment).
 
+## What changed on 2026-12-16: Sat Bir Singh at the Bazaar
+
+Moved on the day by the owner (not in the sheet): *Understanding the Science and Research on
+Yoga* with Sat Bir Singh, Wed 16 9:45–11:00 AM, goes from the Churuata to the **BAZAAR / YOGI
+TEA CAFÉ**. The id does not change (it comes from date, time and title). Fixture v30 → v31.
+Imported 2026-12-16 with `wp ssa seed` (that one row, upsert; content version 51); the
+program page's cache was purged and shows the new venue.
+
 ## What changed on 2026-12-15: the camping area flooded (map v7)
 
 The tent camping area by the Gurdwara flooded and camping moved below the Flag Pole. The new
