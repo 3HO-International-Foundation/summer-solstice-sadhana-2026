@@ -660,7 +660,10 @@ export function MapViewer({
                 <X className="h-4 w-4" />
               </button>
             </div>
-            <div className="grid gap-2 overflow-y-auto p-4 pb-[calc(env(safe-area-inset-bottom)+1.25rem)] sm:grid-cols-2">
+            {/* The wrapper scrolls, not the grid: a grid that is itself the shrinking flex
+                item squeezes its rows to the cards' min-height and long text spills out. */}
+            <div className="min-h-0 overflow-y-auto">
+            <div className="grid gap-2 p-4 pb-[calc(env(safe-area-inset-bottom)+1.25rem)] sm:grid-cols-2">
               {legend.map((item) => (
                 <button
                   key={item.id}
@@ -689,6 +692,7 @@ export function MapViewer({
                   </span>
                 </button>
               ))}
+            </div>
             </div>
           </div>
         </div>
