@@ -2,6 +2,7 @@
 
 import { List, Maximize2, Minus, Plus, RotateCcw, X } from "lucide-react";
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
+import { createPortal } from "react-dom";
 import type React from "react";
 import type { Venue } from "@/lib/types";
 
@@ -276,6 +277,20 @@ export function MapViewer({
     domZoomRef.current = zoom;
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [zoom, dims.w, dims.h]);
+
+  // While the legend is open the page behind it stays put, and Escape closes it.
+  useEffect(() => {
+    if (!showLegend) return;
+    document.body.style.overflow = "hidden";
+    const onKey = (event: KeyboardEvent) => {
+      if (event.key === "Escape") setShowLegend(false);
+    };
+    window.addEventListener("keydown", onKey);
+    return () => {
+      document.body.style.overflow = "";
+      window.removeEventListener("keydown", onKey);
+    };
+  }, [showLegend]);
 
   // Keep the map in bounds when the viewport changes size (rotation, resize).
   useEffect(() => {
@@ -648,13 +663,18 @@ export function MapViewer({
         </div>
       </div>
 
-      {/* Legend modal */}
-      {showLegend && legend.length > 0 && (
+      {/* Legend modal. Portaled to <body>: inside the page, the route transition's
+          transform turns `fixed` into "fixed to the page" and the bottom tab bar
+          covered the sheet's lower part. */}
+      {showLegend && legend.length > 0 && createPortal(
         <div
           className="fixed inset-0 z-60 flex items-end justify-center bg-stone-950/40 backdrop-blur-sm"
           onClick={() => setShowLegend(false)}
         >
           <div
+            role="dialog"
+            aria-modal="true"
+            aria-label="Map venues"
             className="card flex max-h-[82vh] w-full max-w-lg flex-col overflow-hidden rounded-t-2xl"
             onClick={(e) => e.stopPropagation()}
           >
@@ -707,7 +727,8 @@ export function MapViewer({
             </div>
             </div>
           </div>
-        </div>
+        </div>,
+        document.body,
       )}
     </>
   );
